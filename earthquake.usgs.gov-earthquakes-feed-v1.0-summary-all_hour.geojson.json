@@ -1,104 +1,264 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1795847568000,
+    "generated": 1795933968000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 8
+    "count": 15
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.6,
-        "place": "89 km WNW of Karluk, Alaska",
-        "time": 1795847253449,
-        "updated": 1795847334467,
+        "mag": 1.63,
+        "place": "6 km WSW of Hermosa Beach, CA",
+        "time": 1795933008860,
+        "updated": 1795933218787,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xnwedr",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xnwedr.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582328",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41582328.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 39,
-        "net": "ak",
-        "code": "a2026xnwedr",
-        "ids": ",aka2026xnwedr,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 24,
-        "dmin": 0.2,
-        "rms": 0.7,
-        "gap": 166,
+        "sig": 41,
+        "net": "ci",
+        "code": "41582328",
+        "ids": ",ci41582328,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 53,
+        "dmin": 0.09608,
+        "rms": 0.24,
+        "gap": 124,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.6 - 89 km WNW of Karluk, Alaska"
+        "title": "M 1.6 - 6 km WSW of Hermosa Beach, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -155.843,
-          57.886,
-          6.1
+          -118.464,
+          33.85117,
+          13.24
         ]
       },
-      "id": "aka2026xnwedr"
+      "id": "ci41582328"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 4,
-        "place": "10 km WSW of Point MacKenzie, Alaska",
-        "time": 1795846302401,
-        "updated": 1795847353587,
+        "mag": 1.71,
+        "place": "8 km WSW of Manhattan Beach, CA",
+        "time": 1795932855550,
+        "updated": 1795933066458,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xnvqjt",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xnvqjt.geojson",
-        "felt": 614,
-        "cdi": 4.1,
-        "mmi": 3.349,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582320",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41582320.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
         "alert": null,
-        "status": "reviewed",
-        "tsunami": 1,
-        "sig": 498,
-        "net": "ak",
-        "code": "a2026xnvqjt",
-        "ids": ",aka2026xnvqjt,attp77vh,us6000ue2e,",
-        "sources": ",ak,at,us,",
-        "types": ",dyfi,impact-link,origin,phase-data,shakemap,",
-        "nst": 160,
-        "dmin": 0.2,
-        "rms": 0.9,
-        "gap": 20,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 45,
+        "net": "ci",
+        "code": "41582320",
+        "ids": ",ci41582320,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 64,
+        "dmin": 0.1036,
+        "rms": 0.24,
+        "gap": 127,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 4.0 - 10 km WSW of Point MacKenzie, Alaska"
+        "title": "M 1.7 - 8 km WSW of Manhattan Beach, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -150.163,
-          61.333,
-          39.5
+          -118.4905,
+          33.8545,
+          12.48
         ]
       },
-      "id": "aka2026xnvqjt"
+      "id": "ci41582320"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.19,
+        "place": "9 km WSW of Manhattan Beach, CA",
+        "time": 1795931630000,
+        "updated": 1795932260140,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582312",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41582312.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 74,
+        "net": "ci",
+        "code": "41582312",
+        "ids": ",ci41582312,",
+        "sources": ",ci,",
+        "types": ",focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 86,
+        "dmin": 0.1077,
+        "rms": 0.26,
+        "gap": 116,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.2 - 9 km WSW of Manhattan Beach, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.50533,
+          33.85883,
+          10.88
+        ]
+      },
+      "id": "ci41582312"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.65,
+        "place": "4 km SW of Anza, CA",
+        "time": 1795931336990,
+        "updated": 1795931542274,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582304",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41582304.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 6,
+        "net": "ci",
+        "code": "41582304",
+        "ids": ",ci41582304,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 44,
+        "dmin": 0.03875,
+        "rms": 0.14,
+        "gap": 32,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 0.7 - 4 km SW of Anza, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.70767,
+          33.5355,
+          6.33
+        ]
+      },
+      "id": "ci41582304"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.95,
+        "place": "0 km NNW of Indios, Puerto Rico",
+        "time": 1795931332990,
+        "updated": 1795932205840,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540318",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/pr71540318.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 58,
+        "net": "pr",
+        "code": "71540318",
+        "ids": ",pr71540318,",
+        "sources": ",pr,",
+        "types": ",origin,phase-data,",
+        "nst": 9,
+        "dmin": 0.06059,
+        "rms": 0.28,
+        "gap": 166,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.0 - 0 km NNW of Indios, Puerto Rico"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.8221666666667,
+          18.002,
+          12.75
+        ]
+      },
+      "id": "pr71540318"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.94,
+        "place": "7 km WNW of Cobb, CA",
+        "time": 1795931307990,
+        "updated": 1795931405365,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75471236",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75471236.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 14,
+        "net": "nc",
+        "code": "75471236",
+        "ids": ",nc75471236,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 8,
+        "dmin": 0.008735,
+        "rms": 0.01,
+        "gap": 70,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.9 - 7 km WNW of Cobb, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.800003051758,
+          38.8339996337891,
+          1.87999999523163
+        ]
+      },
+      "id": "nc75471236"
     },
     {
       "type": "Feature",
       "properties": {
         "mag": 1.44,
-        "place": "2 km E of The Geysers, CA",
-        "time": 1795845993010,
-        "updated": 1795846090240,
+        "place": "10 km S of San Lucas, CA",
+        "time": 1795931203910,
+        "updated": 1795931300609,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75470571",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75470571.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75471231",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75471231.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
@@ -107,235 +267,355 @@
         "tsunami": 0,
         "sig": 32,
         "net": "nc",
-        "code": "75470571",
-        "ids": ",nc75470571,",
+        "code": "75471231",
+        "ids": ",nc75471231,",
         "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 17,
-        "dmin": 0.00834,
-        "rms": 0.03,
-        "gap": 66,
+        "nst": 11,
+        "dmin": 0.1112,
+        "rms": 0.08,
+        "gap": 98,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 1.4 - 2 km E of The Geysers, CA"
+        "title": "M 1.4 - 10 km S of San Lucas, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.738502502441,
-          38.7750015258789,
-          0.889999985694885
+          -121.040168762207,
+          36.0410003662109,
+          6.23999977111816
         ]
       },
-      "id": "nc75470571"
+      "id": "nc75471231"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 3.25,
-        "place": "17 km WNW of Hāwī, Hawaii",
-        "time": 1795845426990,
-        "updated": 1795847444720,
+        "mag": 0.67,
+        "place": "10 km SE of Winchester, CA",
+        "time": 1795931175460,
+        "updated": 1795931375910,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75077417",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75077417.geojson",
-        "felt": 5,
-        "cdi": 2.7,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582296",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41582296.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 7,
+        "net": "ci",
+        "code": "41582296",
+        "ids": ",ci41582296,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 33,
+        "dmin": 0.007503,
+        "rms": 0.17,
+        "gap": 46,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 0.7 - 10 km SE of Winchester, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.01,
+          33.6425,
+          13.1
+        ]
+      },
+      "id": "ci41582296"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.57,
+        "place": "5 km WSW of Manhattan Beach, CA",
+        "time": 1795930932880,
+        "updated": 1795931150136,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582288",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41582288.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 38,
+        "net": "ci",
+        "code": "41582288",
+        "ids": ",ci41582288,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 51,
+        "dmin": 0.08523,
+        "rms": 0.21,
+        "gap": 128,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.6 - 5 km WSW of Manhattan Beach, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.45983,
+          33.8615,
+          12.52
+        ]
+      },
+      "id": "ci41582288"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.62,
+        "place": "7 km WSW of Hermosa Beach, CA",
+        "time": 1795930696380,
+        "updated": 1795930904605,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582280",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41582280.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 40,
+        "net": "ci",
+        "code": "41582280",
+        "ids": ",ci41582280,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 56,
+        "dmin": 0.09894,
+        "rms": 0.26,
+        "gap": 124,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.6 - 7 km WSW of Hermosa Beach, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.47033,
+          33.85033,
+          12.08
+        ]
+      },
+      "id": "ci41582280"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2,
+        "place": "3 km WSW of Fuig, Puerto Rico",
+        "time": 1795930642220,
+        "updated": 1795931813680,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540313",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/pr71540313.geojson",
+        "felt": null,
+        "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 164,
-        "net": "hv",
-        "code": "75077417",
-        "ids": ",hv75077417,us6000ue2b,",
-        "sources": ",hv,us,",
-        "types": ",dyfi,origin,phase-data,",
-        "nst": 63,
-        "dmin": 0.2758,
-        "rms": 0.15,
-        "gap": 145,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 3.3 - 17 km WNW of Hāwī, Hawaii"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -155.980333333333,
-          20.3251666666667,
-          31.39
-        ]
-      },
-      "id": "hv75077417"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.3,
-        "place": "57 km NNE of Chase, Alaska",
-        "time": 1795845329256,
-        "updated": 1795845535765,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xnvcim",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xnvcim.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 81,
-        "net": "ak",
-        "code": "a2026xnvcim",
-        "ids": ",aka2026xnvcim,",
-        "sources": ",ak,",
+        "sig": 62,
+        "net": "pr",
+        "code": "71540313",
+        "ids": ",pr71540313,",
+        "sources": ",pr,",
         "types": ",origin,phase-data,",
-        "nst": 62,
-        "dmin": 0.5,
-        "rms": 0.8,
-        "gap": 49,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.3 - 57 km NNE of Chase, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -149.719,
-          62.933,
-          64.2
-        ]
-      },
-      "id": "aka2026xnvcim"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.4,
-        "place": "7 km NNE of Boonville, CA",
-        "time": 1795844998430,
-        "updated": 1795845094964,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75470566",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75470566.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 30,
-        "net": "nc",
-        "code": "75470566",
-        "ids": ",nc75470566,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 6,
-        "dmin": 0.08059,
-        "rms": 0.04,
-        "gap": 131,
+        "nst": 3,
+        "dmin": 0.06333,
+        "rms": 0.03,
+        "gap": 184,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 1.4 - 7 km NNE of Boonville, CA"
+        "title": "M 2.0 - 3 km WSW of Fuig, Puerto Rico"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.329002380371,
-          39.0666656494141,
-          6.8899998664856
+          -66.9456666666667,
+          17.9711666666667,
+          6.8
         ]
       },
-      "id": "nc75470566"
+      "id": "pr71540313"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 0.55,
-        "place": "12 km NE of Julian, CA",
-        "time": 1795844905600,
-        "updated": 1795845106458,
+        "mag": 0.85,
+        "place": "7 km WNW of The Geysers, CA",
+        "time": 1795930559790,
+        "updated": 1795930655512,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41580976",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41580976.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75471221",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75471221.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 5,
+        "sig": 11,
+        "net": "nc",
+        "code": "75471221",
+        "ids": ",nc75471221,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 11,
+        "dmin": 0.003235,
+        "rms": 0.01,
+        "gap": 67,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.9 - 7 km WNW of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.825332641602,
+          38.8076667785645,
+          1.12000000476837
+        ]
+      },
+      "id": "nc75471221"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.16,
+        "place": "8 km E of San Diego Country Estates, CA",
+        "time": 1795930461000,
+        "updated": 1795930584740,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582272",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41582272.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 21,
         "net": "ci",
-        "code": "41580976",
-        "ids": ",ci41580976,",
+        "code": "41582272",
+        "ids": ",ci41582272,",
         "sources": ",ci,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 40,
-        "dmin": 0.09814,
-        "rms": 0.22,
-        "gap": 56,
+        "nst": 16,
+        "dmin": 0.1776,
+        "rms": 0.330000013,
+        "gap": 127,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 0.6 - 12 km NE of Julian, CA"
+        "title": "M 1.2 - 8 km E of San Diego Country Estates, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.51433,
-          33.152,
-          6.63
+          -116.6935,
+          33.01433,
+          27.37
         ]
       },
-      "id": "ci41580976"
+      "id": "ci41582272"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.22,
-        "place": "11 km SSW of Idyllwild, CA",
-        "time": 1795844612140,
-        "updated": 1795845282800,
+        "mag": 1.19,
+        "place": "7 km NW of Lake Elsinore, CA",
+        "time": 1795930457450,
+        "updated": 1795930662779,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41580968",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41580968.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582264",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41582264.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 23,
+        "sig": 22,
         "net": "ci",
-        "code": "41580968",
-        "ids": ",ci41580968,",
+        "code": "41582264",
+        "ids": ",ci41582264,",
         "sources": ",ci,",
-        "types": ",focal-mechanism,nearby-cities,origin,phase-data,",
-        "nst": 68,
-        "dmin": 0.05609,
-        "rms": 0.19,
-        "gap": 19,
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 20,
+        "dmin": 0.4346,
+        "rms": 0.45,
+        "gap": 114,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.2 - 11 km SSW of Idyllwild, CA"
+        "title": "M 1.2 - 7 km NW of Lake Elsinore, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.75767,
-          33.64967,
-          13.85
+          -117.3875,
+          33.70717,
+          28.92
         ]
       },
-      "id": "ci41580968"
+      "id": "ci41582264"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.96,
+        "place": "6 km W of Hermosa Beach, CA",
+        "time": 1795930369920,
+        "updated": 1795930988230,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582256",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41582256.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 59,
+        "net": "ci",
+        "code": "41582256",
+        "ids": ",ci41582256,",
+        "sources": ",ci,",
+        "types": ",focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 92,
+        "dmin": 0.09716,
+        "rms": 0.25,
+        "gap": 113,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.0 - 6 km W of Hermosa Beach, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.46733,
+          33.85117,
+          12.89
+        ]
+      },
+      "id": "ci41582256"
     }
   ],
   "bbox": [
-    -155.98033333333,
-    20.325166666667,
-    0.88999998569489,
-    -116.51433,
-    62.933,
-    64.2
+    -122.8253326416,
+    17.971166666667,
+    1.1200000047684,
+    -66.822166666667,
+    38.833999633789,
+    28.92
   ]
 }
