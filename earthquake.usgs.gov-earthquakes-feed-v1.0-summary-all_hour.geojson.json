@@ -1,181 +1,381 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796107639000,
+    "generated": 1796193980000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 4
+    "count": 9
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.1,
-        "place": "22 km W of Petersville, Alaska",
-        "time": 1796107294622,
-        "updated": 1796107425092,
+        "mag": 1.13,
+        "place": "16 km SE of Julian, CA",
+        "time": 1796193342630,
+        "updated": 1796193553721,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtkrxl",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xtkrxl.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584320",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41584320.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 68,
-        "net": "ak",
-        "code": "a2026xtkrxl",
-        "ids": ",aka2026xtkrxl,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 35,
-        "dmin": 0.2,
-        "rms": 0.7,
-        "gap": 100,
+        "sig": 20,
+        "net": "ci",
+        "code": "41584320",
+        "ids": ",ci41584320,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 46,
+        "dmin": 0.06734,
+        "rms": 0.19,
+        "gap": 27,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.1 - 22 km W of Petersville, Alaska"
+        "title": "M 1.1 - 16 km SE of Julian, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -151.204,
-          62.529,
-          90.8
+          -116.49067,
+          32.96883,
+          8.71
         ]
       },
-      "id": "aka2026xtkrxl"
+      "id": "ci41584320"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.44,
-        "place": "3 km NW of The Geysers, CA",
-        "time": 1796107286400,
-        "updated": 1796107496690,
+        "mag": 5.1,
+        "place": "264 km WSW of Adak, Alaska",
+        "time": 1796192916720,
+        "updated": 1796193920040,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75472216",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75472216.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf01",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uf01.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 4.053,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 400,
+        "net": "us",
+        "code": "6000uf01",
+        "ids": ",aka2026xvghiw,us6000uf01,",
+        "sources": ",ak,us,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 82,
+        "dmin": 0.464,
+        "rms": 0.61,
+        "gap": 127,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.1 - 264 km WSW of Adak, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.8062,
+          51.0404,
+          10
+        ]
+      },
+      "id": "us6000uf01"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.7,
+        "place": "4 km W of Cobb, CA",
+        "time": 1796192792850,
+        "updated": 1796192888544,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75472676",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75472676.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 32,
+        "sig": 8,
         "net": "nc",
-        "code": "75472216",
-        "ids": ",nc75472216,",
+        "code": "75472676",
+        "ids": ",nc75472676,",
         "sources": ",nc,",
-        "types": ",focal-mechanism,nearby-cities,origin,phase-data,",
-        "nst": 33,
-        "dmin": 0.003216,
-        "rms": 0.03,
-        "gap": 78,
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 8,
+        "dmin": 0.01064,
+        "rms": 0.02,
+        "gap": 119,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 1.4 - 3 km NW of The Geysers, CA"
+        "title": "M 0.7 - 4 km W of Cobb, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.784164428711,
-          38.7944984436035,
-          3.53999996185303
+          -122.763664245605,
+          38.8209991455078,
+          2.21000003814697
         ]
       },
-      "id": "nc75472216"
+      "id": "nc75472676"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2,
+        "place": "36 km WSW of Nanwalek, Alaska",
+        "time": 1796192747550,
+        "updated": 1796192829804,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvgexa",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xvgexa.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 62,
+        "net": "ak",
+        "code": "a2026xvgexa",
+        "ids": ",aka2026xvgexa,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 33,
+        "dmin": 0.5,
+        "rms": 0.4,
+        "gap": 115,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.0 - 36 km WSW of Nanwalek, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.532,
+          59.261,
+          68
+        ]
+      },
+      "id": "aka2026xvgexa"
     },
     {
       "type": "Feature",
       "properties": {
         "mag": 2.3,
-        "place": "8 km WSW of Manhattan Beach, CA",
-        "time": 1796105930910,
-        "updated": 1796107272230,
+        "place": "79 km N of Aleneva, Alaska",
+        "time": 1796192690563,
+        "updated": 1796192775399,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41583872",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41583872.geojson",
-        "felt": 24,
-        "cdi": 2.2,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 87,
-        "net": "ci",
-        "code": "41583872",
-        "ids": ",ci41583872,",
-        "sources": ",ci,",
-        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 106,
-        "dmin": 0.105,
-        "rms": 0.26,
-        "gap": 128,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.3 - 8 km WSW of Manhattan Beach, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.492,
-          33.85367,
-          11.4
-        ]
-      },
-      "id": "ci41583872"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.18,
-        "place": "9 km NW of Pinnacles, CA",
-        "time": 1796105459810,
-        "updated": 1796106740912,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75472211",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75472211.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvgdrb",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xvgdrb.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 73,
-        "net": "nc",
-        "code": "75472211",
-        "ids": ",nc75472211,",
-        "sources": ",nc,",
-        "types": ",focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 38,
-        "dmin": 0.03192,
-        "rms": 0.24,
-        "gap": 36,
-        "magType": "md",
+        "sig": 81,
+        "net": "ak",
+        "code": "a2026xvgdrb",
+        "ids": ",aka2026xvgdrb,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 10,
+        "dmin": 0.3,
+        "rms": 0.4,
+        "gap": 126,
+        "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.2 - 9 km NW of Pinnacles, CA"
+        "title": "M 2.3 - 79 km N of Aleneva, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.220664978027,
-          36.5863342285156,
-          5.53999996185303
+          -152.776,
+          58.771,
+          56.4
         ]
       },
-      "id": "nc75472211"
+      "id": "aka2026xvgdrb"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.3,
+        "place": "71 km N of Isangel, Vanuatu",
+        "time": 1796191363034,
+        "updated": 1796192293040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uezw",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uezw.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 432,
+        "net": "us",
+        "code": "6000uezw",
+        "ids": ",us6000uezw,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 50,
+        "dmin": 4.088,
+        "rms": 0.54,
+        "gap": 118,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.3 - 71 km N of Isangel, Vanuatu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169.3106,
+          -18.8952,
+          243.217
+        ]
+      },
+      "id": "us6000uezw"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.47,
+        "place": "15 km SW of Olancha, CA",
+        "time": 1796191279380,
+        "updated": 1796191491794,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584312",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41584312.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 33,
+        "net": "ci",
+        "code": "41584312",
+        "ids": ",ci41584312,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 21,
+        "dmin": 0.2647,
+        "rms": 0.18,
+        "gap": 60,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.5 - 15 km SW of Olancha, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.10883,
+          36.17567,
+          2.34
+        ]
+      },
+      "id": "ci41584312"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.07,
+        "place": "2 km SE of The Geysers, CA",
+        "time": 1796191045780,
+        "updated": 1796191143233,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75472666",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75472666.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 18,
+        "net": "nc",
+        "code": "75472666",
+        "ids": ",nc75472666,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 10,
+        "dmin": 0.01228,
+        "rms": 0.04,
+        "gap": 82,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.1 - 2 km SE of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.743667602539,
+          38.7649993896484,
+          -0.699999988079071
+        ]
+      },
+      "id": "nc75472666"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.92,
+        "place": "6 km W of Manhattan Beach, CA",
+        "time": 1796190399000,
+        "updated": 1796190613746,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584304",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41584304.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 57,
+        "net": "ci",
+        "code": "41584304",
+        "ids": ",ci41584304,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 86,
+        "dmin": 0.07578,
+        "rms": 0.25,
+        "gap": 121,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.9 - 6 km W of Manhattan Beach, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.46983,
+          33.8765,
+          12.05
+        ]
+      },
+      "id": "ci41584304"
     }
   ],
   "bbox": [
-    -151.204,
-    33.85367,
-    3.539999961853,
-    -118.492,
-    62.529,
-    90.8
+    -152.776,
+    -18.8952,
+    -0.69999998807907,
+    179.8062,
+    59.261,
+    243.217
   ]
 }
