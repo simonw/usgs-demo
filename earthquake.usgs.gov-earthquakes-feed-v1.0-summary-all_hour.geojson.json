@@ -1,264 +1,184 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796280457000,
+    "generated": 1796366077000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 7
+    "count": 8
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.1,
-        "place": "30 km WNW of Ester, Alaska",
-        "time": 1796280062267,
-        "updated": 1796280121103,
+        "mag": 2.2,
+        "place": "15 km ENE of Silver Springs, Alaska",
+        "time": 1796364406978,
+        "updated": 1796364604810,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xxcsro",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xxcsro.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xyxpoe",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xyxpoe.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 19,
+        "sig": 74,
         "net": "ak",
-        "code": "a2026xxcsro",
-        "ids": ",aka2026xxcsro,",
+        "code": "a2026xyxpoe",
+        "ids": ",aka2026xyxpoe,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 7,
-        "dmin": 0.2,
-        "rms": 0.7,
-        "gap": 120,
+        "nst": 39,
+        "dmin": 0.3,
+        "rms": 0.9,
+        "gap": 34,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.1 - 30 km WNW of Ester, Alaska"
+        "title": "M 2.2 - 15 km ENE of Silver Springs, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -148.637,
-          64.916,
-          8.5
+          -145.056,
+          62.044,
+          0.3
         ]
       },
-      "id": "aka2026xxcsro"
+      "id": "aka2026xyxpoe"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.64,
-        "place": "5 km SW of Manhattan Beach, CA",
-        "time": 1796278879470,
-        "updated": 1796279096641,
+        "mag": 2.34,
+        "place": "1 km SW of Fuig, Puerto Rico",
+        "time": 1796363810160,
+        "updated": 1796365245410,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584680",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41584680.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540773",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/pr71540773.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
-        "status": "automatic",
+        "status": "reviewed",
         "tsunami": 0,
-        "sig": 41,
-        "net": "ci",
-        "code": "41584680",
-        "ids": ",ci41584680,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 53,
-        "dmin": 0.09009,
-        "rms": 0.23,
-        "gap": 122,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.6 - 5 km SW of Manhattan Beach, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.4585,
-          33.85583,
-          14.17
-        ]
-      },
-      "id": "ci41584680"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.5,
-        "place": "68 km NW of Eureka Roadhouse, Alaska",
-        "time": 1796278138585,
-        "updated": 1796278223944,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xxbnrh",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xxbnrh.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 35,
-        "net": "ak",
-        "code": "a2026xxbnrh",
-        "ids": ",aka2026xxbnrh,",
-        "sources": ",ak,",
+        "sig": 84,
+        "net": "pr",
+        "code": "71540773",
+        "ids": ",pr71540773,",
+        "sources": ",pr,",
         "types": ",origin,phase-data,",
-        "nst": 17,
-        "dmin": 0.2,
+        "nst": 9,
+        "dmin": 0.04654,
         "rms": 0.5,
-        "gap": 106,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.5 - 68 km NW of Eureka Roadhouse, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -147.985,
-          62.415,
-          51.3
-        ]
-      },
-      "id": "aka2026xxbnrh"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.8,
-        "place": "30 km WNW of Bayview, CA",
-        "time": 1796277651810,
-        "updated": 1796277750512,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473061",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75473061.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 50,
-        "net": "nc",
-        "code": "75473061",
-        "ids": ",nc75473061,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 11,
-        "dmin": 0.3645,
-        "rms": 0.16,
-        "gap": 272,
+        "gap": 172,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 1.8 - 30 km WNW of Bayview, CA"
+        "title": "M 2.3 - 1 km SW of Fuig, Puerto Rico"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -124.501831054688,
-          40.8844985961914,
-          17
+          -66.928,
+          17.9788333333333,
+          9.99
         ]
       },
-      "id": "nc75473061"
+      "id": "pr71540773"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 0.4,
-        "place": "4 km NNW of The Geysers, CA",
-        "time": 1796277225120,
-        "updated": 1796277320650,
+        "mag": 0.75,
+        "place": "7 km NW of The Geysers, CA",
+        "time": 1796363352440,
+        "updated": 1796363446448,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473056",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75473056.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473491",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75473491.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 2,
+        "sig": 9,
         "net": "nc",
-        "code": "75473056",
-        "ids": ",nc75473056,",
+        "code": "75473491",
+        "ids": ",nc75473491,",
         "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 7,
-        "dmin": 0.009559,
-        "rms": 0.03,
-        "gap": 103,
+        "nst": 10,
+        "dmin": 0.01014,
+        "rms": 0.02,
+        "gap": 101,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 0.4 - 4 km NNW of The Geysers, CA"
+        "title": "M 0.8 - 7 km NW of The Geysers, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.783164978027,
-          38.8091659545898,
-          0.0199999995529652
+          -122.81916809082,
+          38.8153343200684,
+          2.66000008583069
         ]
       },
-      "id": "nc75473056"
+      "id": "nc75473491"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.69,
-        "place": "6 km WSW of Manhattan Beach, CA",
-        "time": 1796277036900,
-        "updated": 1796277700220,
+        "mag": 2.75,
+        "place": "27 km NW of Ocotillo, CA",
+        "time": 1796363344410,
+        "updated": 1796364013110,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584672",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41584672.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585184",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41585184.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 44,
+        "sig": 116,
         "net": "ci",
-        "code": "41584672",
-        "ids": ",ci41584672,",
+        "code": "41585184",
+        "ids": ",ci41585184,",
         "sources": ",ci,",
         "types": ",focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 61,
-        "dmin": 0.09191,
-        "rms": 0.25,
-        "gap": 123,
+        "nst": 89,
+        "dmin": 0.135,
+        "rms": 0.24,
+        "gap": 53,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.7 - 6 km WSW of Manhattan Beach, CA"
+        "title": "M 2.8 - 27 km NW of Ocotillo, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.4675,
-          33.857,
-          10.73
+          -116.224,
+          32.87467,
+          10.01
         ]
       },
-      "id": "ci41584672"
+      "id": "ci41585184"
     },
     {
       "type": "Feature",
       "properties": {
         "mag": 2.1,
-        "place": "22 km SW of Trapper Creek, Alaska",
-        "time": 1796276919877,
-        "updated": 1796277025643,
+        "place": "28 km S of Denali National Park, Alaska",
+        "time": 1796363001282,
+        "updated": 1796363081031,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xxazfz",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xxazfz.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xywvjy",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xywvjy.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
@@ -267,35 +187,155 @@
         "tsunami": 0,
         "sig": 68,
         "net": "ak",
-        "code": "a2026xxazfz",
-        "ids": ",aka2026xxazfz,",
+        "code": "a2026xywvjy",
+        "ids": ",aka2026xywvjy,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 36,
-        "dmin": 0.3,
+        "nst": 22,
+        "dmin": 0.2,
         "rms": 0.8,
-        "gap": 98,
+        "gap": 69,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.1 - 22 km SW of Trapper Creek, Alaska"
+        "title": "M 2.1 - 28 km S of Denali National Park, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -150.543,
-          62.173,
-          5
+          -151.62,
+          63.287,
+          11.3
         ]
       },
-      "id": "aka2026xxazfz"
+      "id": "aka2026xywvjy"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.1,
+        "place": "61 km SE of Ugashik, Alaska",
+        "time": 1796362873880,
+        "updated": 1796362954849,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xywtkg",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xywtkg.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 68,
+        "net": "ak",
+        "code": "a2026xywtkg",
+        "ids": ",aka2026xywtkg,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 8,
+        "dmin": 0.5,
+        "rms": 0.3,
+        "gap": 207,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.1 - 61 km SE of Ugashik, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.609,
+          57.169,
+          11.6
+        ]
+      },
+      "id": "aka2026xywtkg"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.5,
+        "place": "15 km E of Halibut Cove, Alaska",
+        "time": 1796362678082,
+        "updated": 1796362914904,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xywqok",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xywqok.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 96,
+        "net": "ak",
+        "code": "a2026xywqok",
+        "ids": ",aka2026xywqok,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 53,
+        "dmin": 0.2,
+        "rms": 0.8,
+        "gap": 152,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.5 - 15 km E of Halibut Cove, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.945,
+          59.579,
+          38.2
+        ]
+      },
+      "id": "aka2026xywqok"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.5,
+        "place": "40 km WNW of Ninilchik, Alaska",
+        "time": 1796362552874,
+        "updated": 1796362727849,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xywoqn",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xywoqn.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 35,
+        "net": "ak",
+        "code": "a2026xywoqn",
+        "ids": ",aka2026xywoqn,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 17,
+        "dmin": 0.2,
+        "rms": 0.3,
+        "gap": 166,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.5 - 40 km WNW of Ninilchik, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.361,
+          60.166,
+          80.4
+        ]
+      },
+      "id": "aka2026xywoqn"
     }
   ],
   "bbox": [
-    -150.543,
-    33.85583,
-    0.019999999552965,
-    -118.4585,
-    64.916,
-    51.3
+    -156.609,
+    17.978833333333,
+    0.3,
+    -66.928,
+    63.287,
+    80.4
   ]
 }
