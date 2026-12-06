@@ -1,181 +1,461 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796452369000,
+    "generated": 1796538769000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 4
+    "count": 11
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.8,
-        "place": "57 km NW of McCarthy, Alaska",
-        "time": 1796452175398,
-        "updated": 1796452264048,
+        "mag": 1.04,
+        "place": "3 km NNW of The Geysers, CA",
+        "time": 1796538241220,
+        "updated": 1796538340718,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yaujwy",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yaujwy.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474271",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75474271.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 50,
-        "net": "ak",
-        "code": "a2026yaujwy",
-        "ids": ",aka2026yaujwy,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 15,
-        "dmin": 0.3,
-        "rms": 0.5,
-        "gap": 93,
-        "magType": "ml",
+        "sig": 17,
+        "net": "nc",
+        "code": "75474271",
+        "ids": ",nc75474271,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 16,
+        "dmin": 0.007453,
+        "rms": 0.02,
+        "gap": 80,
+        "magType": "md",
         "type": "earthquake",
-        "title": "M 1.8 - 57 km NW of McCarthy, Alaska"
+        "title": "M 1.0 - 3 km NNW of The Geysers, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -143.567,
-          61.843,
-          5
+          -122.768997192383,
+          38.8023338317871,
+          1.37999999523163
         ]
       },
-      "id": "aka2026yaujwy"
+      "id": "nc75474271"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 6.1,
-        "place": "southern East Pacific Rise",
-        "time": 1796449775649,
-        "updated": 1796451525575,
+        "mag": 1.5,
+        "place": "8 km NE of Susitna North, Alaska",
+        "time": 1796537569413,
+        "updated": 1796537804583,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufvn.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycpvxv",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ycpvxv.geojson",
         "felt": null,
         "cdi": null,
-        "mmi": 0,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 35,
+        "net": "ak",
+        "code": "a2026ycpvxv",
+        "ids": ",aka2026ycpvxv,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 6,
+        "dmin": 0.3,
+        "rms": 1.2,
+        "gap": 169,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.5 - 8 km NE of Susitna North, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.756,
+          62.218,
+          42.7
+        ]
+      },
+      "id": "aka2026ycpvxv"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.5,
+        "place": "28 km W of Susitna, Alaska",
+        "time": 1796537420696,
+        "updated": 1796537494973,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycpqze",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ycpqze.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 35,
+        "net": "ak",
+        "code": "a2026ycpqze",
+        "ids": ",aka2026ycpqze,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 10,
+        "dmin": 0.2,
+        "rms": 0.2,
+        "gap": 108,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.5 - 28 km W of Susitna, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.05,
+          61.577,
+          77.6
+        ]
+      },
+      "id": "aka2026ycpqze"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.7,
+        "place": "33 km NNE of Chickaloon, Alaska",
+        "time": 1796537336287,
+        "updated": 1796537434480,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycpsny",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ycpsny.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 44,
+        "net": "ak",
+        "code": "a2026ycpsny",
+        "ids": ",aka2026ycpsny,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 22,
+        "dmin": 0.3,
+        "rms": 0.8,
+        "gap": 89,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.7 - 33 km NNE of Chickaloon, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -148.302,
+          62.088,
+          33.7
+        ]
+      },
+      "id": "aka2026ycpsny"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.1,
+        "place": "41 km NW of Beluga, Alaska",
+        "time": 1796537064519,
+        "updated": 1796537124512,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycpoqd",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ycpoqd.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 19,
+        "net": "ak",
+        "code": "a2026ycpoqd",
+        "ids": ",aka2026ycpoqd,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 9,
+        "dmin": 0.2,
+        "rms": 0.9,
+        "gap": 207,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.1 - 41 km NW of Beluga, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.522,
+          61.448,
+          32.7
+        ]
+      },
+      "id": "aka2026ycpoqd"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.6,
+        "place": "108 km NNE of Bangkalan, Indonesia",
+        "time": 1796536999431,
+        "updated": 1796538736040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug1q.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 1.332,
         "alert": "green",
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 572,
+        "sig": 482,
         "net": "us",
-        "code": "6000ufvn",
-        "ids": ",us6000ufvn,",
+        "code": "6000ug1q",
+        "ids": ",us6000ug1q,",
         "sources": ",us,",
-        "types": ",losspager,origin,phase-data,shakemap,",
-        "nst": 49,
-        "dmin": 28.123,
-        "rms": 1.27,
-        "gap": 75,
+        "types": ",losspager,moment-tensor,origin,phase-data,shakemap,",
+        "nst": 77,
+        "dmin": 6.726,
+        "rms": 0.87,
+        "gap": 59,
         "magType": "mww",
         "type": "earthquake",
-        "title": "M 6.1 - southern East Pacific Rise"
+        "title": "M 5.6 - 108 km NNE of Bangkalan, Indonesia"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -124.2773,
-          -56.1283,
-          10
+          113.084,
+          -6.1264,
+          588.668
         ]
       },
-      "id": "us6000ufvn"
+      "id": "us6000ug1q"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 2,
-        "place": "40 km WNW of Anchor Point, Alaska",
-        "time": 1796449448252,
-        "updated": 1796449591054,
+        "mag": 0.82,
+        "place": "10 km WNW of The Geysers, CA",
+        "time": 1796536860140,
+        "updated": 1796536954942,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yaswml",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yaswml.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474266",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75474266.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 62,
-        "net": "ak",
-        "code": "a2026yaswml",
-        "ids": ",aka2026yaswml,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 59,
-        "dmin": 0.2,
-        "rms": 0.7,
-        "gap": 77,
-        "magType": "ml",
+        "sig": 10,
+        "net": "nc",
+        "code": "75474266",
+        "ids": ",nc75474266,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 8,
+        "dmin": 0.01628,
+        "rms": 0.01,
+        "gap": 102,
+        "magType": "md",
         "type": "earthquake",
-        "title": "M 2.0 - 40 km WNW of Anchor Point, Alaska"
+        "title": "M 0.8 - 10 km WNW of The Geysers, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -152.494,
-          59.919,
-          89.4
+          -122.855499267578,
+          38.8261680603027,
+          2.3199999332428
         ]
       },
-      "id": "aka2026yaswml"
+      "id": "nc75474266"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 3.18,
-        "place": "36 km N of Cruz Bay, U.S. Virgin Islands",
-        "time": 1796449087210,
-        "updated": 1796450019290,
+        "mag": 1.07,
+        "place": "8 km S of Banning, CA",
+        "time": 1796536661750,
+        "updated": 1796536862886,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540838",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/pr71540838.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586168",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41586168.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
-        "status": "reviewed",
+        "status": "automatic",
         "tsunami": 0,
-        "sig": 156,
-        "net": "pr",
-        "code": "71540838",
-        "ids": ",pr71540838,",
-        "sources": ",pr,",
-        "types": ",origin,phase-data,",
-        "nst": 8,
-        "dmin": 0.2605,
-        "rms": 0.11,
-        "gap": 259,
-        "magType": "md",
+        "sig": 18,
+        "net": "ci",
+        "code": "41586168",
+        "ids": ",ci41586168,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 47,
+        "dmin": 0.06765,
+        "rms": 0.15,
+        "gap": 35,
+        "magType": "ml",
         "type": "earthquake",
-        "title": "M 3.2 - 36 km N of Cruz Bay, U.S. Virgin Islands"
+        "title": "M 1.1 - 8 km S of Banning, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -64.736,
-          18.6576666666667,
-          49.33
+          -116.8745,
+          33.855,
+          9.71
         ]
       },
-      "id": "pr71540838"
+      "id": "ci41586168"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.5,
+        "place": "35 km WNW of Clam Gulch, Alaska",
+        "time": 1796536423106,
+        "updated": 1796536484287,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycpfha",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ycpfha.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 35,
+        "net": "ak",
+        "code": "a2026ycpfha",
+        "ids": ",aka2026ycpfha,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 23,
+        "dmin": 0.3,
+        "rms": 0.3,
+        "gap": 132,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.5 - 35 km WNW of Clam Gulch, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.977,
+          60.361,
+          81.3
+        ]
+      },
+      "id": "aka2026ycpfha"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.78,
+        "place": "8 km NW of The Geysers, CA",
+        "time": 1796536034460,
+        "updated": 1796536129929,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474261",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75474261.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 9,
+        "net": "nc",
+        "code": "75474261",
+        "ids": ",nc75474261,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 11,
+        "dmin": 0.007276,
+        "rms": 0.01,
+        "gap": 63,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.8 - 8 km NW of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.814002990723,
+          38.8300018310547,
+          2.02999997138977
+        ]
+      },
+      "id": "nc75474261"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.1,
+        "place": "280 km ESE of Attu Station, Alaska",
+        "time": 1796535195646,
+        "updated": 1796537912491,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yconrt",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yconrt.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.944,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 259,
+        "net": "ak",
+        "code": "a2026yconrt",
+        "ids": ",aka2026yconrt,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 25,
+        "dmin": 1.1,
+        "rms": 0.6,
+        "gap": 199,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.1 - 280 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.873,
+          51.73,
+          14.2
+        ]
+      },
+      "id": "aka2026yconrt"
     }
   ],
   "bbox": [
-    -152.494,
-    -56.1283,
-    5,
-    -64.736,
-    61.843,
-    89.4
+    -151.977,
+    -6.1264,
+    1.3799999952316,
+    176.873,
+    62.218,
+    588.668
   ]
 }
