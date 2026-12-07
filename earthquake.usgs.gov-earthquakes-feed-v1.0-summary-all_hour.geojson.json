@@ -1,144 +1,224 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796538769000,
+    "generated": 1796626020000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 11
+    "count": 10
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.04,
-        "place": "3 km NNW of The Geysers, CA",
-        "time": 1796538241220,
-        "updated": 1796538340718,
+        "mag": 0.93,
+        "place": "3 km NNE of Moreno Valley, CA",
+        "time": 1796625636570,
+        "updated": 1796625846798,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474271",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75474271.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586696",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41586696.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 17,
-        "net": "nc",
-        "code": "75474271",
-        "ids": ",nc75474271,",
-        "sources": ",nc,",
+        "sig": 13,
+        "net": "ci",
+        "code": "41586696",
+        "ids": ",ci41586696,",
+        "sources": ",ci,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 16,
-        "dmin": 0.007453,
-        "rms": 0.02,
-        "gap": 80,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 1.0 - 3 km NNW of The Geysers, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.768997192383,
-          38.8023338317871,
-          1.37999999523163
-        ]
-      },
-      "id": "nc75474271"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.5,
-        "place": "8 km NE of Susitna North, Alaska",
-        "time": 1796537569413,
-        "updated": 1796537804583,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycpvxv",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ycpvxv.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 35,
-        "net": "ak",
-        "code": "a2026ycpvxv",
-        "ids": ",aka2026ycpvxv,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 6,
-        "dmin": 0.3,
-        "rms": 1.2,
-        "gap": 169,
+        "nst": 28,
+        "dmin": 0.03371,
+        "rms": 0.15,
+        "gap": 78,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.5 - 8 km NE of Susitna North, Alaska"
+        "title": "M 0.9 - 3 km NNE of Moreno Valley, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -149.756,
-          62.218,
-          42.7
+          -117.213,
+          33.95167,
+          12.99
         ]
       },
-      "id": "aka2026ycpvxv"
+      "id": "ci41586696"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.5,
-        "place": "28 km W of Susitna, Alaska",
-        "time": 1796537420696,
-        "updated": 1796537494973,
+        "mag": 1.6,
+        "place": "64 km ESE of Denali National Park, Alaska",
+        "time": 1796625424804,
+        "updated": 1796625524336,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycpqze",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ycpqze.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yemrnj",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yemrnj.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 35,
+        "sig": 39,
         "net": "ak",
-        "code": "a2026ycpqze",
-        "ids": ",aka2026ycpqze,",
+        "code": "a2026yemrnj",
+        "ids": ",aka2026yemrnj,",
         "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 14,
+        "dmin": 0.7,
+        "rms": 0.3,
+        "gap": 135,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.6 - 64 km ESE of Denali National Park, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.576,
+          63.277,
+          127.4
+        ]
+      },
+      "id": "aka2026yemrnj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.4,
+        "place": "10 km S of Talkeetna, Alaska",
+        "time": 1796624693253,
+        "updated": 1796624774880,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yemgyn",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yemgyn.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 30,
+        "net": "ak",
+        "code": "a2026yemgyn",
+        "ids": ",aka2026yemgyn,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 9,
+        "dmin": 0.2,
+        "rms": 0.3,
+        "gap": 92,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.4 - 10 km S of Talkeetna, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.121,
+          62.229,
+          22.1
+        ]
+      },
+      "id": "aka2026yemgyn"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.75,
+        "place": "63 km NE of Tonopah, Nevada",
+        "time": 1796624038342,
+        "updated": 1796624198996,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927897",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nn00927897.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 47,
+        "net": "nn",
+        "code": "00927897",
+        "ids": ",nn00927897,",
+        "sources": ",nn,",
         "types": ",origin,phase-data,",
         "nst": 10,
-        "dmin": 0.2,
-        "rms": 0.2,
-        "gap": 108,
+        "dmin": 0.565,
+        "rms": 0.4873,
+        "gap": 166,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.5 - 28 km W of Susitna, Alaska"
+        "title": "M 1.8 - 63 km NE of Tonopah, Nevada"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -151.05,
-          61.577,
-          77.6
+          -116.6583,
+          38.4252,
+          15.9735
         ]
       },
-      "id": "aka2026ycpqze"
+      "id": "nn00927897"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.4,
+        "place": "116 km WSW of Covenant Life, Alaska",
+        "time": 1796623667582,
+        "updated": 1796623784765,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yelrax",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yelrax.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 89,
+        "net": "ak",
+        "code": "a2026yelrax",
+        "ids": ",aka2026yelrax,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 17,
+        "dmin": 0.9,
+        "rms": 0.6,
+        "gap": 161,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.4 - 116 km WSW of Covenant Life, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.878,
+          58.987,
+          5
+        ]
+      },
+      "id": "aka2026yelrax"
     },
     {
       "type": "Feature",
       "properties": {
         "mag": 1.7,
-        "place": "33 km NNE of Chickaloon, Alaska",
-        "time": 1796537336287,
-        "updated": 1796537434480,
+        "place": "4 km NW of The Geysers, CA",
+        "time": 1796623516730,
+        "updated": 1796623730100,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycpsny",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ycpsny.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474786",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75474786.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
@@ -146,119 +226,79 @@
         "status": "automatic",
         "tsunami": 0,
         "sig": 44,
-        "net": "ak",
-        "code": "a2026ycpsny",
-        "ids": ",aka2026ycpsny,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 22,
-        "dmin": 0.3,
-        "rms": 0.8,
-        "gap": 89,
-        "magType": "ml",
+        "net": "nc",
+        "code": "75474786",
+        "ids": ",nc75474786,",
+        "sources": ",nc,",
+        "types": ",focal-mechanism,nearby-cities,origin,phase-data,",
+        "nst": 32,
+        "dmin": 0.008438,
+        "rms": 0.05,
+        "gap": 58,
+        "magType": "md",
         "type": "earthquake",
-        "title": "M 1.7 - 33 km NNE of Chickaloon, Alaska"
+        "title": "M 1.7 - 4 km NW of The Geysers, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -148.302,
-          62.088,
-          33.7
+          -122.78150177002,
+          38.8048324584961,
+          2.80999994277954
         ]
       },
-      "id": "aka2026ycpsny"
+      "id": "nc75474786"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.1,
-        "place": "41 km NW of Beluga, Alaska",
-        "time": 1796537064519,
-        "updated": 1796537124512,
+        "mag": 1.6,
+        "place": "57 km S of Cantwell, Alaska",
+        "time": 1796623289651,
+        "updated": 1796623365288,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycpoqd",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ycpoqd.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yelmrc",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yelmrc.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 19,
+        "sig": 39,
         "net": "ak",
-        "code": "a2026ycpoqd",
-        "ids": ",aka2026ycpoqd,",
+        "code": "a2026yelmrc",
+        "ids": ",aka2026yelmrc,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 9,
-        "dmin": 0.2,
-        "rms": 0.9,
-        "gap": 207,
+        "nst": 13,
+        "dmin": 0.1,
+        "rms": 0.5,
+        "gap": 111,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.1 - 41 km NW of Beluga, Alaska"
+        "title": "M 1.6 - 57 km S of Cantwell, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -151.522,
-          61.448,
-          32.7
+          -148.92,
+          62.878,
+          67.4
         ]
       },
-      "id": "aka2026ycpoqd"
+      "id": "aka2026yelmrc"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 5.6,
-        "place": "108 km NNE of Bangkalan, Indonesia",
-        "time": 1796536999431,
-        "updated": 1796538736040,
+        "mag": 0.8,
+        "place": "4 km SW of Anza, CA",
+        "time": 1796622972590,
+        "updated": 1796623179326,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug1q.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": 1.332,
-        "alert": "green",
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 482,
-        "net": "us",
-        "code": "6000ug1q",
-        "ids": ",us6000ug1q,",
-        "sources": ",us,",
-        "types": ",losspager,moment-tensor,origin,phase-data,shakemap,",
-        "nst": 77,
-        "dmin": 6.726,
-        "rms": 0.87,
-        "gap": 59,
-        "magType": "mww",
-        "type": "earthquake",
-        "title": "M 5.6 - 108 km NNE of Bangkalan, Indonesia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          113.084,
-          -6.1264,
-          588.668
-        ]
-      },
-      "id": "us6000ug1q"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.82,
-        "place": "10 km WNW of The Geysers, CA",
-        "time": 1796536860140,
-        "updated": 1796536954942,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474266",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75474266.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586688",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41586688.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
@@ -266,196 +306,116 @@
         "status": "automatic",
         "tsunami": 0,
         "sig": 10,
-        "net": "nc",
-        "code": "75474266",
-        "ids": ",nc75474266,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 8,
-        "dmin": 0.01628,
-        "rms": 0.01,
-        "gap": 102,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 0.8 - 10 km WNW of The Geysers, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.855499267578,
-          38.8261680603027,
-          2.3199999332428
-        ]
-      },
-      "id": "nc75474266"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.07,
-        "place": "8 km S of Banning, CA",
-        "time": 1796536661750,
-        "updated": 1796536862886,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586168",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41586168.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 18,
         "net": "ci",
-        "code": "41586168",
-        "ids": ",ci41586168,",
+        "code": "41586688",
+        "ids": ",ci41586688,",
         "sources": ",ci,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 47,
-        "dmin": 0.06765,
-        "rms": 0.15,
-        "gap": 35,
+        "nst": 50,
+        "dmin": 0.03907,
+        "rms": 0.18,
+        "gap": 30,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.1 - 8 km S of Banning, CA"
+        "title": "M 0.8 - 4 km SW of Anza, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.8745,
-          33.855,
-          9.71
+          -116.70683,
+          33.53567,
+          5.96
         ]
       },
-      "id": "ci41586168"
+      "id": "ci41586688"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.5,
-        "place": "35 km WNW of Clam Gulch, Alaska",
-        "time": 1796536423106,
-        "updated": 1796536484287,
+        "mag": 1.6,
+        "place": "30 km WSW of Ferry, Alaska",
+        "time": 1796622586431,
+        "updated": 1796622654715,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycpfha",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ycpfha.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yelcna",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yelcna.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 35,
+        "sig": 39,
         "net": "ak",
-        "code": "a2026ycpfha",
-        "ids": ",aka2026ycpfha,",
+        "code": "a2026yelcna",
+        "ids": ",aka2026yelcna,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 23,
-        "dmin": 0.3,
-        "rms": 0.3,
-        "gap": 132,
+        "nst": 12,
+        "dmin": 0.4,
+        "rms": 0.5,
+        "gap": 100,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.5 - 35 km WNW of Clam Gulch, Alaska"
+        "title": "M 1.6 - 30 km WSW of Ferry, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -151.977,
-          60.361,
-          81.3
+          -149.732,
+          63.963,
+          4.4
         ]
       },
-      "id": "aka2026ycpfha"
+      "id": "aka2026yelcna"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 0.78,
-        "place": "8 km NW of The Geysers, CA",
-        "time": 1796536034460,
-        "updated": 1796536129929,
+        "mag": 2.18,
+        "place": "50 km NE of Tonopah, Nevada",
+        "time": 1796622432624,
+        "updated": 1796622598838,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474261",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75474261.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927896",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nn00927896.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 9,
-        "net": "nc",
-        "code": "75474261",
-        "ids": ",nc75474261,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 11,
-        "dmin": 0.007276,
-        "rms": 0.01,
-        "gap": 63,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 0.8 - 8 km NW of The Geysers, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.814002990723,
-          38.8300018310547,
-          2.02999997138977
-        ]
-      },
-      "id": "nc75474261"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.1,
-        "place": "280 km ESE of Attu Station, Alaska",
-        "time": 1796535195646,
-        "updated": 1796537912491,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yconrt",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yconrt.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": 2.944,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 259,
-        "net": "ak",
-        "code": "a2026yconrt",
-        "ids": ",aka2026yconrt,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,shakemap,",
-        "nst": 25,
-        "dmin": 1.1,
-        "rms": 0.6,
-        "gap": 199,
+        "sig": 73,
+        "net": "nn",
+        "code": "00927896",
+        "ids": ",nn00927896,",
+        "sources": ",nn,",
+        "types": ",origin,phase-data,",
+        "nst": 12,
+        "dmin": 0.932,
+        "rms": 0.1965,
+        "gap": 193,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 4.1 - 280 km ESE of Attu Station, Alaska"
+        "title": "M 2.2 - 50 km NE of Tonopah, Nevada"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          176.873,
-          51.73,
-          14.2
+          -116.7718,
+          38.3382,
+          4.0992
         ]
       },
-      "id": "aka2026yconrt"
+      "id": "nn00927896"
     }
   ],
   "bbox": [
-    -151.977,
-    -6.1264,
-    1.3799999952316,
-    176.873,
-    62.218,
-    588.668
+    -150.576,
+    33.53567,
+    2.8099999427795,
+    -116.6583,
+    63.963,
+    127.4
   ]
 }
