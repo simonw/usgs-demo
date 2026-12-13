@@ -1,64 +1,224 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797057480000,
+    "generated": 1797143902000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 12
+    "count": 8
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.1,
-        "place": "29 km S of Chickaloon, Alaska",
-        "time": 1797057271096,
-        "updated": 1797057334349,
+        "mag": 1.8,
+        "place": "15 km ENE of Manley Hot Springs, Alaska",
+        "time": 1797143608114,
+        "updated": 1797143714672,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynssdo",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ynssdo.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yporuy",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yporuy.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 19,
+        "sig": 50,
         "net": "ak",
-        "code": "a2026ynssdo",
-        "ids": ",aka2026ynssdo,",
+        "code": "a2026yporuy",
+        "ids": ",aka2026yporuy,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 7,
-        "dmin": 0.1,
-        "rms": 0.1,
+        "nst": 10,
+        "dmin": 0.4,
+        "rms": 0.5,
         "gap": 106,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.1 - 29 km S of Chickaloon, Alaska"
+        "title": "M 1.8 - 15 km ENE of Manley Hot Springs, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -148.363,
-          61.536,
-          25.8
+          -150.352,
+          65.073,
+          6.8
         ]
       },
-      "id": "aka2026ynssdo"
+      "id": "aka2026yporuy"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.05,
+        "place": "8 km W of Cobb, CA",
+        "time": 1797143089410,
+        "updated": 1797143187218,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477616",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75477616.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 17,
+        "net": "nc",
+        "code": "75477616",
+        "ids": ",nc75477616,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 12,
+        "dmin": 0.01315,
+        "rms": 0.02,
+        "gap": 71,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.1 - 8 km W of Cobb, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.818832397461,
+          38.8366661071777,
+          2.23000001907349
+        ]
+      },
+      "id": "nc75477616"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.33,
+        "place": "8 km WNW of Cobb, CA",
+        "time": 1797143042920,
+        "updated": 1797143137572,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477611",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75477611.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 2,
+        "net": "nc",
+        "code": "75477611",
+        "ids": ",nc75477611,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 8,
+        "dmin": 0.0139,
+        "rms": 0.01,
+        "gap": 69,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.3 - 8 km WNW of Cobb, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.817832946777,
+          38.8368339538574,
+          1.87000000476837
+        ]
+      },
+      "id": "nc75477611"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 3,
+        "place": "60 km S of Whites City, New Mexico",
+        "time": 1797142360985,
+        "updated": 1797143058166,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ylpprj",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/tx2026ylpprj.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 138,
+        "net": "tx",
+        "code": "2026ylpprj",
+        "ids": ",us7000u5yk,tx2026ylpprj,",
+        "sources": ",us,tx,",
+        "types": ",origin,phase-data,",
+        "nst": 46,
+        "dmin": 0.1,
+        "rms": 0.2,
+        "gap": 72,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 3.0 - 60 km S of Whites City, New Mexico"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.34,
+          31.627,
+          6.4075
+        ]
+      },
+      "id": "tx2026ylpprj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "83 km SSE of Amahai, Indonesia",
+        "time": 1797141998071,
+        "updated": 1797143798040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yi",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5yi.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u5yi",
+        "ids": ",us7000u5yi,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 42,
+        "dmin": 8.941,
+        "rms": 0.58,
+        "gap": 98,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 83 km SSE of Amahai, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.1467,
+          -4.0636,
+          115.297
+        ]
+      },
+      "id": "us7000u5yi"
     },
     {
       "type": "Feature",
       "properties": {
         "mag": 0.96,
-        "place": "6 km SSW of Pearblossom, CA",
-        "time": 1797057181240,
-        "updated": 1797057389724,
+        "place": "6 km NW of The Geysers, CA",
+        "time": 1797141463890,
+        "updated": 1797141558243,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589120",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41589120.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477606",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75477606.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
@@ -66,436 +226,116 @@
         "status": "automatic",
         "tsunami": 0,
         "sig": 14,
-        "net": "ci",
-        "code": "41589120",
-        "ids": ",ci41589120,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 30,
-        "dmin": 0.02296,
-        "rms": 0.16,
-        "gap": 36,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.0 - 6 km SSW of Pearblossom, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.9285,
-          34.45467,
-          9.09
-        ]
-      },
-      "id": "ci41589120"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.28,
-        "place": "10 km NE of San Martin, CA",
-        "time": 1797057167430,
-        "updated": 1797057264229,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477196",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75477196.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 25,
         "net": "nc",
-        "code": "75477196",
-        "ids": ",nc75477196,",
+        "code": "75477606",
+        "ids": ",nc75477606,",
         "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 18,
-        "dmin": 0.06835,
-        "rms": 0.11,
-        "gap": 74,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 1.3 - 10 km NE of San Martin, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -121.518997192383,
-          37.1356658935547,
-          8.51000022888184
-        ]
-      },
-      "id": "nc75477196"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.3,
-        "place": "36 km S of South Van Horn, Alaska",
-        "time": 1797057034464,
-        "updated": 1797057144758,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynsosr",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ynsosr.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 26,
-        "net": "ak",
-        "code": "a2026ynsosr",
-        "ids": ",aka2026ynsosr,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 7,
-        "dmin": 0.1,
-        "rms": 0.2,
-        "gap": 112,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.3 - 36 km S of South Van Horn, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -147.899,
-          64.484,
-          13.9
-        ]
-      },
-      "id": "aka2026ynsosr"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.26,
-        "place": "8 km SSW of Idyllwild, CA",
-        "time": 1797056919090,
-        "updated": 1797057131139,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589112",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41589112.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 24,
-        "net": "ci",
-        "code": "41589112",
-        "ids": ",ci41589112,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 65,
-        "dmin": 0.05512,
-        "rms": 0.19,
-        "gap": 25,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.3 - 8 km SSW of Idyllwild, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.76483,
-          33.67567,
-          14.71
-        ]
-      },
-      "id": "ci41589112"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2,
-        "place": "11 km SW of Point MacKenzie, Alaska",
-        "time": 1797056319027,
-        "updated": 1797056394639,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynsejm",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ynsejm.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 62,
-        "net": "ak",
-        "code": "a2026ynsejm",
-        "ids": ",aka2026ynsejm,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 21,
-        "dmin": 0.1,
-        "rms": 0.8,
-        "gap": 131,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.0 - 11 km SW of Point MacKenzie, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -150.123,
-          61.281,
-          38.3
-        ]
-      },
-      "id": "aka2026ynsejm"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.5,
-        "place": "29 km S of Chickaloon, Alaska",
-        "time": 1797055947519,
-        "updated": 1797056054135,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynrzab",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ynrzab.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 35,
-        "net": "ak",
-        "code": "a2026ynrzab",
-        "ids": ",aka2026ynrzab,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 11,
-        "dmin": 0.1,
-        "rms": 0.6,
-        "gap": 52,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.5 - 29 km S of Chickaloon, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -148.361,
-          61.538,
-          9.5
-        ]
-      },
-      "id": "aka2026ynrzab"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.83,
-        "place": "22 km SW of New Idria, CA",
-        "time": 1797055907900,
-        "updated": 1797056003886,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477181",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75477181.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 11,
-        "net": "nc",
-        "code": "75477181",
-        "ids": ",nc75477181,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 8,
-        "dmin": 0.068,
-        "rms": 0.03,
-        "gap": 132,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 0.8 - 22 km SW of New Idria, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -120.84349822998,
-          36.2748336791992,
-          7.15000009536743
-        ]
-      },
-      "id": "nc75477181"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.21,
-        "place": "7 km W of Cobb, CA",
-        "time": 1797055823030,
-        "updated": 1797055918988,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477176",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75477176.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 1,
-        "net": "nc",
-        "code": "75477176",
-        "ids": ",nc75477176,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 8,
-        "dmin": 0.008586,
+        "nst": 12,
+        "dmin": 0.008328,
         "rms": 0.02,
-        "gap": 84,
+        "gap": 63,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 0.2 - 7 km W of Cobb, CA"
+        "title": "M 1.0 - 6 km NW of The Geysers, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.797164916992,
-          38.8316650390625,
-          1.85000002384186
+          -122.808334350586,
+          38.8151664733887,
+          0.300000011920929
         ]
       },
-      "id": "nc75477176"
+      "id": "nc75477606"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.5,
-        "place": "59 km WNW of Tatitlek, Alaska",
-        "time": 1797055630453,
-        "updated": 1797055714072,
+        "mag": 0.59,
+        "place": "7 km NW of The Geysers, CA",
+        "time": 1797141327090,
+        "updated": 1797141423389,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynrule",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ynrule.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477601",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75477601.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 35,
-        "net": "ak",
-        "code": "a2026ynrule",
-        "ids": ",aka2026ynrule,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 8,
-        "dmin": 0.2,
-        "rms": 0.2,
-        "gap": 159,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.5 - 59 km WNW of Tatitlek, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -147.713,
-          61.036,
-          29.2
-        ]
-      },
-      "id": "aka2026ynrule"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.7,
-        "place": "11 km WNW of Cobb, CA",
-        "time": 1797055527850,
-        "updated": 1797055624982,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477171",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75477171.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 8,
+        "sig": 5,
         "net": "nc",
-        "code": "75477171",
-        "ids": ",nc75477171,",
+        "code": "75477601",
+        "ids": ",nc75477601,",
         "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 10,
-        "dmin": 0.01366,
-        "rms": 0.01,
-        "gap": 139,
+        "nst": 9,
+        "dmin": 0.002197,
+        "rms": 0.02,
+        "gap": 85,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 0.7 - 11 km WNW of Cobb, CA"
+        "title": "M 0.6 - 7 km NW of The Geysers, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.846832275391,
-          38.8489990234375,
+          -122.811500549316,
+          38.8214988708496,
           1.69000005722046
         ]
       },
-      "id": "nc75477171"
+      "id": "nc75477601"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 2,
-        "place": "21 km W of Petersville, Alaska",
-        "time": 1797054699500,
-        "updated": 1797054785422,
+        "mag": 1.8,
+        "place": "12 km WNW of Healy, Alaska",
+        "time": 1797141134560,
+        "updated": 1797141213976,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynrgzk",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ynrgzk.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypnibh",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ypnibh.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 62,
+        "sig": 50,
         "net": "ak",
-        "code": "a2026ynrgzk",
-        "ids": ",aka2026ynrgzk,",
+        "code": "a2026ypnibh",
+        "ids": ",aka2026ypnibh,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 26,
-        "dmin": 0.4,
-        "rms": 0.5,
-        "gap": 72,
+        "nst": 17,
+        "dmin": 0.2,
+        "rms": 0.6,
+        "gap": 73,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.0 - 21 km W of Petersville, Alaska"
+        "title": "M 1.8 - 12 km WNW of Healy, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -151.183,
-          62.473,
-          92.3
+          -149.199,
+          63.895,
+          3.4
         ]
       },
-      "id": "aka2026ynrgzk"
+      "id": "aka2026ypnibh"
     }
   ],
   "bbox": [
-    -151.183,
-    33.67567,
-    1.6900000572205,
-    -116.76483,
-    64.484,
-    92.3
+    -150.352,
+    -4.0636,
+    0.30000001192093,
+    129.1467,
+    65.073,
+    115.297
   ]
 }
