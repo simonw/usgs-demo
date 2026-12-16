@@ -1,144 +1,64 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797316993000,
+    "generated": 1797402712000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 6
+    "count": 4
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.8,
-        "place": "16 km N of Cooper Landing, Alaska",
-        "time": 1797316804430,
-        "updated": 1797316883995,
+        "mag": 0.63,
+        "place": "8 km NW of The Geysers, CA",
+        "time": 1797401218320,
+        "updated": 1797401314797,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytgyqw",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ytgyqw.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478941",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75478941.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 50,
-        "net": "ak",
-        "code": "a2026ytgyqw",
-        "ids": ",aka2026ytgyqw,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 20,
-        "dmin": 0.2,
-        "rms": 0.4,
-        "gap": 120,
-        "magType": "ml",
+        "sig": 6,
+        "net": "nc",
+        "code": "75478941",
+        "ids": ",nc75478941,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 6,
+        "dmin": 0.01328,
+        "rms": 0.01,
+        "gap": 89,
+        "magType": "md",
         "type": "earthquake",
-        "title": "M 1.8 - 16 km N of Cooper Landing, Alaska"
+        "title": "M 0.6 - 8 km NW of The Geysers, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -149.835,
-          60.638,
-          33.7
+          -122.81916809082,
+          38.8348350524902,
+          2.20000004768372
         ]
       },
-      "id": "aka2026ytgyqw"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5.3,
-        "place": "52 km ENE of Ossora, Russia",
-        "time": 1797315717042,
-        "updated": 1797316696040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6a3.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 432,
-        "net": "us",
-        "code": "7000u6a3",
-        "ids": ",us7000u6a3,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 109,
-        "dmin": 6.721,
-        "rms": 0.88,
-        "gap": 40,
-        "magType": "mww",
-        "type": "earthquake",
-        "title": "M 5.3 - 52 km ENE of Ossora, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          163.9549,
-          59.3804,
-          10
-        ]
-      },
-      "id": "us7000u6a3"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.33,
-        "place": "9 km NE of Indio, CA",
-        "time": 1797314806560,
-        "updated": 1797316177128,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590432",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41590432.geojson",
-        "felt": 7,
-        "cdi": 2.8,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 85,
-        "net": "ci",
-        "code": "41590432",
-        "ids": ",ci41590432,",
-        "sources": ",ci,",
-        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 101,
-        "dmin": 0.0548,
-        "rms": 0.200000003,
-        "gap": 35,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.3 - 9 km NE of Indio, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.15717,
-          33.78533,
-          4.97
-        ]
-      },
-      "id": "ci41590432"
+      "id": "nc75478941"
     },
     {
       "type": "Feature",
       "properties": {
         "mag": 1.9,
-        "place": "63 km SSE of Cantwell, Alaska",
-        "time": 1797314727577,
-        "updated": 1797314844835,
+        "place": "63 km N of Petersville, Alaska",
+        "time": 1797401026656,
+        "updated": 1797401134101,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytfuqs",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ytfuqs.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yvbttr",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yvbttr.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
@@ -147,115 +67,115 @@
         "tsunami": 0,
         "sig": 56,
         "net": "ak",
-        "code": "a2026ytfuqs",
-        "ids": ",aka2026ytfuqs,",
+        "code": "a2026yvbttr",
+        "ids": ",aka2026yvbttr,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 28,
-        "dmin": 0.1,
-        "rms": 0.8,
+        "nst": 16,
+        "dmin": 0.5,
+        "rms": 0.4,
         "gap": 56,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.9 - 63 km SSE of Cantwell, Alaska"
+        "title": "M 1.9 - 63 km N of Petersville, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -148.678,
-          62.835,
-          0.3
+          -150.642,
+          63.062,
+          108
         ]
       },
-      "id": "aka2026ytfuqs"
+      "id": "aka2026yvbttr"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.4,
-        "place": "65 km NNE of Chignik Lagoon, Alaska",
-        "time": 1797314135958,
-        "updated": 1797314314080,
+        "mag": 5.4,
+        "place": "91 km SW of El Palmarcito, Mexico",
+        "time": 1797400789675,
+        "updated": 1797402520952,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytfmcv",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ytfmcv.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6hb.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 3.877,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 449,
+        "net": "us",
+        "code": "7000u6hb",
+        "ids": ",us7000u6hb,",
+        "sources": ",us,",
+        "types": ",losspager,origin,phase-data,shakemap,",
+        "nst": 76,
+        "dmin": 2.117,
+        "rms": 1.07,
+        "gap": 151,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.4 - 91 km SW of El Palmarcito, Mexico"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.887,
+          14.994,
+          47.581
+        ]
+      },
+      "id": "us7000u6hb"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.6,
+        "place": "8 km W of Cobb, CA",
+        "time": 1797399517870,
+        "updated": 1797399615595,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478936",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75478936.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 30,
-        "net": "ak",
-        "code": "a2026ytfmcv",
-        "ids": ",aka2026ytfmcv,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 9,
-        "dmin": 0,
-        "rms": 0.2,
-        "gap": 168,
-        "magType": "ml",
+        "sig": 6,
+        "net": "nc",
+        "code": "75478936",
+        "ids": ",nc75478936,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 7,
+        "dmin": 0.008812,
+        "rms": 0.01,
+        "gap": 81,
+        "magType": "md",
         "type": "earthquake",
-        "title": "M 1.4 - 65 km NNE of Chignik Lagoon, Alaska"
+        "title": "M 0.6 - 8 km W of Cobb, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -158.312,
-          56.882,
-          12.5
+          -122.811332702637,
+          38.8321647644043,
+          2.00999999046326
         ]
       },
-      "id": "aka2026ytfmcv"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.51,
-        "place": "1 km NE of Norwalk, CA",
-        "time": 1797313700050,
-        "updated": 1797313823892,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590424",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41590424.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 35,
-        "net": "ci",
-        "code": "41590424",
-        "ids": ",ci41590424,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 18,
-        "dmin": 0.1628,
-        "rms": 0.349999994,
-        "gap": 72,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.5 - 1 km NE of Norwalk, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.0745,
-          33.91483,
-          5.12
-        ]
-      },
-      "id": "ci41590424"
+      "id": "nc75478936"
     }
   ],
   "bbox": [
-    -158.312,
-    33.78533,
-    0.3,
-    163.9549,
-    62.835,
-    33.7
+    -150.642,
+    14.994,
+    2.0099999904633,
+    -93.887,
+    63.062,
+    108
   ]
 }
