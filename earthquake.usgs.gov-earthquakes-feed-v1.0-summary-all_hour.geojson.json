@@ -1,144 +1,264 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797489173000,
+    "generated": 1797575570000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 6
+    "count": 7
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 2,
-        "place": "18 km N of Sutton-Alpine, Alaska",
-        "time": 1797487681557,
-        "updated": 1797488238338,
+        "mag": 1.6,
+        "place": "55 km SSE of Glacier View, Alaska",
+        "time": 1797575476859,
+        "updated": 1797575541888,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ywxxzv",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ywxxzv.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yyussz",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yyussz.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 62,
+        "sig": 39,
         "net": "ak",
-        "code": "a2026ywxxzv",
-        "ids": ",aka2026ywxxzv,",
+        "code": "a2026yyussz",
+        "ids": ",aka2026yyussz,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 14,
-        "dmin": 0.2,
-        "rms": 0.7,
-        "gap": 111,
+        "nst": 13,
+        "dmin": 0.4,
+        "rms": 0.6,
+        "gap": 81,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.0 - 18 km N of Sutton-Alpine, Alaska"
+        "title": "M 1.6 - 55 km SSE of Glacier View, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -148.701,
-          61.945,
-          4.5
+          -147.434,
+          61.32,
+          20.1
         ]
       },
-      "id": "aka2026ywxxzv"
+      "id": "aka2026yyussz"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.01,
-        "place": "12 km WNW of Calipatria, CA",
-        "time": 1797487339210,
-        "updated": 1797487539920,
+        "mag": 1.8,
+        "place": "9 km NNW of Minto, Alaska",
+        "time": 1797575204976,
+        "updated": 1797575413073,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591264",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41591264.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yyuovf",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yyuovf.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 16,
-        "net": "ci",
-        "code": "41591264",
-        "ids": ",ci41591264,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 29,
-        "dmin": 0.0254,
-        "rms": 0.21,
-        "gap": 65,
+        "sig": 50,
+        "net": "ak",
+        "code": "a2026yyuovf",
+        "ids": ",aka2026yyuovf,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 11,
+        "dmin": 0.6,
+        "rms": 0.4,
+        "gap": 128,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.0 - 12 km WNW of Calipatria, CA"
+        "title": "M 1.8 - 9 km NNW of Minto, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -115.64,
-          33.16233,
-          3.81
+          -149.412,
+          65.234,
+          5
         ]
       },
-      "id": "ci41591264"
+      "id": "aka2026yyuovf"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.13,
-        "place": "3 km SE of Lytle Creek, CA",
-        "time": 1797486765330,
-        "updated": 1797486965277,
+        "mag": 1.29,
+        "place": "2 km S of Loma Linda, CA",
+        "time": 1797574913920,
+        "updated": 1797575118176,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591248",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41591248.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591704",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41591704.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 20,
+        "sig": 26,
         "net": "ci",
-        "code": "41591248",
-        "ids": ",ci41591248,",
+        "code": "41591704",
+        "ids": ",ci41591704,",
         "sources": ",ci,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 53,
-        "dmin": 0.04082,
-        "rms": 0.2,
+        "nst": 68,
+        "dmin": 0.07785,
+        "rms": 0.18,
         "gap": 34,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.1 - 3 km SE of Lytle Creek, CA"
+        "title": "M 1.3 - 2 km S of Loma Linda, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.47767,
-          34.24433,
-          10.24
+          -117.25717,
+          34.03033,
+          4.63
         ]
       },
-      "id": "ci41591248"
+      "id": "ci41591704"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.3,
+        "place": "10 km SE of Ninilchik, Alaska",
+        "time": 1797574712597,
+        "updated": 1797574882268,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yyuhri",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yyuhri.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 81,
+        "net": "ak",
+        "code": "a2026yyuhri",
+        "ids": ",aka2026yyuhri,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 44,
+        "dmin": 0.4,
+        "rms": 0.5,
+        "gap": 69,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.3 - 10 km SE of Ninilchik, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.55,
+          59.98,
+          82.1
+        ]
+      },
+      "id": "aka2026yyuhri"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.26,
+        "place": "6 km WSW of Beaumont, CA",
+        "time": 1797574494840,
+        "updated": 1797574694639,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591696",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41591696.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 24,
+        "net": "ci",
+        "code": "41591696",
+        "ids": ",ci41591696,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 66,
+        "dmin": 0.04988,
+        "rms": 0.17,
+        "gap": 22,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.3 - 6 km WSW of Beaumont, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.0395,
+          33.912,
+          15.21
+        ]
+      },
+      "id": "ci41591696"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.27,
+        "place": "7 km NW of The Geysers, CA",
+        "time": 1797574163560,
+        "updated": 1797574256676,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480051",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75480051.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 25,
+        "net": "nc",
+        "code": "75480051",
+        "ids": ",nc75480051,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 6,
+        "dmin": 0.01131,
+        "rms": 0.09,
+        "gap": 226,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.3 - 7 km NW of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.817832946777,
+          38.813835144043,
+          10.6400003433228
+        ]
+      },
+      "id": "nc75480051"
     },
     {
       "type": "Feature",
       "properties": {
         "mag": 1.09,
-        "place": "13 km WNW of Calipatria, CA",
-        "time": 1797486601230,
-        "updated": 1797486812897,
+        "place": "5 km NW of The Geysers, CA",
+        "time": 1797573293520,
+        "updated": 1797573390162,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591240",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41591240.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480041",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75480041.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
@@ -146,116 +266,36 @@
         "status": "automatic",
         "tsunami": 0,
         "sig": 18,
-        "net": "ci",
-        "code": "41591240",
-        "ids": ",ci41591240,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 29,
-        "dmin": 0.02711,
-        "rms": 0.2,
-        "gap": 49,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.1 - 13 km WNW of Calipatria, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -115.643,
-          33.163,
-          3.89
-        ]
-      },
-      "id": "ci41591240"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.56,
-        "place": "3 km WSW of Anza, CA",
-        "time": 1797486356150,
-        "updated": 1797486556157,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591232",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41591232.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 5,
-        "net": "ci",
-        "code": "41591232",
-        "ids": ",ci41591232,",
-        "sources": ",ci,",
+        "net": "nc",
+        "code": "75480041",
+        "ids": ",nc75480041,",
+        "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 20,
-        "dmin": 0.03853,
-        "rms": 0.1,
-        "gap": 52,
-        "magType": "ml",
+        "nst": 19,
+        "dmin": 0.008582,
+        "rms": 0.01,
+        "gap": 67,
+        "magType": "md",
         "type": "earthquake",
-        "title": "M 0.6 - 3 km WSW of Anza, CA"
+        "title": "M 1.1 - 5 km NW of The Geysers, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.704,
-          33.53867,
-          6.26
+          -122.793998718262,
+          38.8165016174316,
+          3.32999992370605
         ]
       },
-      "id": "ci41591232"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.5,
-        "place": "20 km W of Tanacross, Alaska",
-        "time": 1797486018563,
-        "updated": 1797486103831,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ywwzzj",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ywwzzj.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 35,
-        "net": "ak",
-        "code": "a2026ywwzzj",
-        "ids": ",aka2026ywwzzj,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 8,
-        "dmin": 0.3,
-        "rms": 0.4,
-        "gap": 135,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.5 - 20 km W of Tanacross, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -143.744,
-          63.364,
-          11.1
-        ]
-      },
-      "id": "aka2026ywwzzj"
+      "id": "nc75480041"
     }
   ],
   "bbox": [
-    -148.701,
-    33.16233,
-    3.81,
-    -115.64,
-    63.364,
-    11.1
+    -151.55,
+    33.912,
+    3.329999923706,
+    -117.0395,
+    65.234,
+    82.1
   ]
 }
