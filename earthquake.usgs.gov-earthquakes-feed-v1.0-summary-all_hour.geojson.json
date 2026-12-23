@@ -1,221 +1,261 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797921206000,
+    "generated": 1798007640000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 5
+    "count": 6
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 0.81,
-        "place": "21 km SSW of La Quinta, CA",
-        "time": 1797920574360,
-        "updated": 1797920776101,
+        "mag": 2.4,
+        "place": "9 km ENE of Talkeetna, Alaska",
+        "time": 1798007340085,
+        "updated": 1798007432555,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41593200",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41593200.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ziatpw",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ziatpw.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 10,
-        "net": "ci",
-        "code": "41593200",
-        "ids": ",ci41593200,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 30,
-        "dmin": 0.1668,
-        "rms": 0.14,
-        "gap": 68,
+        "sig": 89,
+        "net": "ak",
+        "code": "a2026ziatpw",
+        "ids": ",aka2026ziatpw,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 29,
+        "dmin": 0.7,
+        "rms": 0.7,
+        "gap": 66,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 0.8 - 21 km SSW of La Quinta, CA"
+        "title": "M 2.4 - 9 km ENE of Talkeetna, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.396,
-          33.48767,
-          10.94
+          -149.937,
+          62.356,
+          5
         ]
       },
-      "id": "ci41593200"
+      "id": "aka2026ziatpw"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.08,
-        "place": "4 km NW of The Geysers, CA",
-        "time": 1797919461960,
-        "updated": 1797919559285,
+        "mag": 1.22,
+        "place": "2 km NE of San Ramon, CA",
+        "time": 1798007106610,
+        "updated": 1798007206381,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481866",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75481866.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482691",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75482691.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 18,
+        "sig": 23,
         "net": "nc",
-        "code": "75481866",
-        "ids": ",nc75481866,",
+        "code": "75482691",
+        "ids": ",nc75482691,",
         "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
         "nst": 9,
-        "dmin": 0.0106,
+        "dmin": 0.02404,
         "rms": 0.04,
-        "gap": 78,
+        "gap": 84,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 1.1 - 4 km NW of The Geysers, CA"
+        "title": "M 1.2 - 2 km NE of San Ramon, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.781829833984,
-          38.8026657104492,
-          0.0199999995529652
+          -121.960998535156,
+          37.7891654968262,
+          7.6399998664856
         ]
       },
-      "id": "nc75481866"
+      "id": "nc75482691"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.7,
+        "place": "9 km N of Anza, CA",
+        "time": 1798006532310,
+        "updated": 1798006736568,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379295",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41379295.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 8,
+        "net": "ci",
+        "code": "41379295",
+        "ids": ",ci41379295,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 17,
+        "dmin": 0.08574,
+        "rms": 0.09,
+        "gap": 61,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 0.7 - 9 km N of Anza, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.66117,
+          33.6375,
+          13.65
+        ]
+      },
+      "id": "ci41379295"
     },
     {
       "type": "Feature",
       "properties": {
         "mag": 1.6,
-        "place": "21 km S of Westbrook, Texas",
-        "time": 1797918233144,
-        "updated": 1797920721576,
+        "place": "49 km WSW of Nabesna, Alaska",
+        "time": 1798005972200,
+        "updated": 1798006072894,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026zccetz",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/tx2026zccetz.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 39,
-        "net": "tx",
-        "code": "2026zccetz",
-        "ids": ",tx2026zccetz,",
-        "sources": ",tx,",
-        "types": ",origin,phase-data,",
-        "nst": 29,
-        "dmin": 0.3,
-        "rms": 0.2,
-        "gap": 87,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.6 - 21 km S of Westbrook, Texas"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -101.023,
-          32.164,
-          8.6914
-        ]
-      },
-      "id": "tx2026zccetz"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.9,
-        "place": "41 km WSW of Carahue, Chile",
-        "time": 1797918170246,
-        "updated": 1797920137040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7uc",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7uc.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 369,
-        "net": "us",
-        "code": "7000u7uc",
-        "ids": ",us7000u7uc,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 43,
-        "dmin": 0.177,
-        "rms": 0.99,
-        "gap": 139,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.9 - 41 km WSW of Carahue, Chile"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.5616,
-          -38.9123,
-          34.867
-        ]
-      },
-      "id": "us7000u7uc"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.5,
-        "place": "17 km SE of Yosemite Valley, CA",
-        "time": 1797917641480,
-        "updated": 1797917738216,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481856",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75481856.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhzzvn",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zhzzvn.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 35,
-        "net": "nc",
-        "code": "75481856",
-        "ids": ",nc75481856,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
+        "sig": 39,
+        "net": "ak",
+        "code": "a2026zhzzvn",
+        "ids": ",aka2026zhzzvn,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
         "nst": 11,
-        "dmin": 0.1485,
-        "rms": 0.04,
-        "gap": 129,
-        "magType": "md",
+        "dmin": 0.2,
+        "rms": 0.8,
+        "gap": 167,
+        "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.5 - 17 km SE of Yosemite Valley, CA"
+        "title": "M 1.6 - 49 km WSW of Nabesna, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.448333740234,
-          37.622501373291,
-          1.63999998569489
+          -143.827,
+          62.135,
+          9.3
         ]
       },
-      "id": "nc75481856"
+      "id": "aka2026zhzzvn"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.03,
+        "place": "15 km NNW of Laytonville, CA",
+        "time": 1798004757730,
+        "updated": 1798004855954,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482686",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75482686.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 63,
+        "net": "nc",
+        "code": "75482686",
+        "ids": ",nc75482686,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 14,
+        "dmin": 0.05699,
+        "rms": 0.05,
+        "gap": 81,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.0 - 15 km NNW of Laytonville, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.555168151855,
+          39.8116683959961,
+          9.64999961853027
+        ]
+      },
+      "id": "nc75482686"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.6,
+        "place": "44 km WSW of Cantwell, Alaska",
+        "time": 1798004545886,
+        "updated": 1798004723157,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhzerx",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zhzerx.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 104,
+        "net": "ak",
+        "code": "a2026zhzerx",
+        "ids": ",aka2026zhzerx,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 52,
+        "dmin": 0.4,
+        "rms": 0.8,
+        "gap": 100,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.6 - 44 km WSW of Cantwell, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.779,
+          63.241,
+          87.7
+        ]
+      },
+      "id": "aka2026zhzerx"
     }
   ],
   "bbox": [
-    -122.78182983398,
-    -38.9123,
-    0.019999999552965,
-    -73.5616,
-    38.802665710449,
-    34.867
+    -149.937,
+    33.6375,
+    5,
+    -116.66117,
+    63.241,
+    87.7
   ]
 }
