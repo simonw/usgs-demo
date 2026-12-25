@@ -1,301 +1,181 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798094040000,
+    "generated": 1798180440000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 7
+    "count": 4
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.2,
-        "place": "3 km NE of San Ramon, CA",
-        "time": 1798093355360,
-        "updated": 1798093453759,
+        "mag": 1.21,
+        "place": "7 km NW of The Geysers, CA",
+        "time": 1798179119410,
+        "updated": 1798179215995,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483336",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75483336.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483831",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75483831.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 22,
+        "sig": 23,
         "net": "nc",
-        "code": "75483336",
-        "ids": ",nc75483336,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 8,
-        "dmin": 0.02438,
-        "rms": 0.07,
-        "gap": 112,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 1.2 - 3 km NE of San Ramon, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -121.956497192383,
-          37.7999992370605,
-          4.94000005722046
-        ]
-      },
-      "id": "nc75483336"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.62,
-        "place": "10 km WNW of Pinnacles, CA",
-        "time": 1798092689150,
-        "updated": 1798092784448,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483326",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75483326.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 40,
-        "net": "nc",
-        "code": "75483326",
-        "ids": ",nc75483326,",
+        "code": "75483831",
+        "ids": ",nc75483831,",
         "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
         "nst": 11,
-        "dmin": 0.04307,
-        "rms": 0.22,
-        "gap": 107,
+        "dmin": 0.01218,
+        "rms": 0.02,
+        "gap": 110,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 1.6 - 10 km WNW of Pinnacles, CA"
+        "title": "M 1.2 - 7 km NW of The Geysers, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.238166809082,
-          36.5788345336914,
+          -122.81583404541,
+          38.8151664733887,
           2.92000007629395
         ]
       },
-      "id": "nc75483326"
+      "id": "nc75483831"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.97,
-        "place": "3 km ENE of San Ramon, CA",
-        "time": 1798092444620,
-        "updated": 1798092544617,
+        "mag": 2.59,
+        "place": "4 km SW of Indios, Puerto Rico",
+        "time": 1798177233630,
+        "updated": 1798178946740,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483321",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75483321.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542148",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/pr71542148.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 60,
-        "net": "nc",
-        "code": "75483321",
-        "ids": ",nc75483321,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 22,
-        "dmin": 0.01591,
-        "rms": 0.06,
-        "gap": 59,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 2.0 - 3 km ENE of San Ramon, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -121.948669433594,
-          37.7938346862793,
-          7.53000020980835
-        ]
-      },
-      "id": "nc75483321"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.03,
-        "place": "2 km WNW of Anderson Springs, CA",
-        "time": 1798092261470,
-        "updated": 1798092359753,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483316",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75483316.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 16,
-        "net": "nc",
-        "code": "75483316",
-        "ids": ",nc75483316,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 7,
-        "dmin": 0.01506,
-        "rms": 0.01,
-        "gap": 108,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 1.0 - 2 km WNW of Anderson Springs, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.713333129883,
-          38.7784996032715,
-          1.62000000476837
-        ]
-      },
-      "id": "nc75483316"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5.4,
-        "place": "Pacific-Antarctic Ridge",
-        "time": 1798091715373,
-        "updated": 1798093181138,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89z",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u89z.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": 0,
-        "alert": "green",
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 449,
-        "net": "us",
-        "code": "7000u89z",
-        "ids": ",us7000u89z,",
-        "sources": ",us,",
-        "types": ",losspager,origin,phase-data,shakemap,",
-        "nst": 51,
-        "dmin": 27.434,
-        "rms": 0.81,
-        "gap": 105,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 5.4 - Pacific-Antarctic Ridge"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -141.7883,
-          -56.6385,
-          10
-        ]
-      },
-      "id": "us7000u89z"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.7,
-        "place": "65 km NW of Skwentna, Alaska",
-        "time": 1798091139082,
-        "updated": 1798091222064,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjvipg",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zjvipg.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 44,
-        "net": "ak",
-        "code": "a2026zjvipg",
-        "ids": ",aka2026zjvipg,",
-        "sources": ",ak,",
+        "sig": 103,
+        "net": "pr",
+        "code": "71542148",
+        "ids": ",pr71542148,",
+        "sources": ",pr,",
         "types": ",origin,phase-data,",
-        "nst": 8,
-        "dmin": 0.4,
-        "rms": 0.5,
-        "gap": 166,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.7 - 65 km NW of Skwentna, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -152.176,
-          62.449,
-          100.7
-        ]
-      },
-      "id": "aka2026zjvipg"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.46,
-        "place": "8 km SSW of Muir Beach, CA",
-        "time": 1798090610100,
-        "updated": 1798090708300,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483311",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75483311.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 33,
-        "net": "nc",
-        "code": "75483311",
-        "ids": ",nc75483311,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 12,
-        "dmin": 0.08283,
-        "rms": 0.03,
-        "gap": 176,
+        "nst": 11,
+        "dmin": 0.0356,
+        "rms": 0.17,
+        "gap": 196,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 1.5 - 8 km SSW of Muir Beach, CA"
+        "title": "M 2.6 - 4 km SW of Indios, Puerto Rico"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.627670288086,
-          37.7999992370605,
-          5.23000001907349
+          -66.8451666666667,
+          17.9603333333333,
+          11.8
         ]
       },
-      "id": "nc75483311"
+      "id": "pr71542148"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.54,
+        "place": "6 km SSW of Indios, Puerto Rico",
+        "time": 1798177161580,
+        "updated": 1798178898810,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542143",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/pr71542143.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 99,
+        "net": "pr",
+        "code": "71542143",
+        "ids": ",pr71542143,",
+        "sources": ",pr,",
+        "types": ",origin,phase-data,",
+        "nst": 11,
+        "dmin": 0.04983,
+        "rms": 0.31,
+        "gap": 178,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.5 - 6 km SSW of Indios, Puerto Rico"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.8391666666667,
+          17.9428333333333,
+          14.56
+        ]
+      },
+      "id": "pr71542143"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.3,
+        "place": "63 km ESE of Knik River, Alaska",
+        "time": 1798177026483,
+        "updated": 1798177092117,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlrbtk",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zlrbtk.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 26,
+        "net": "ak",
+        "code": "a2026zlrbtk",
+        "ids": ",aka2026zlrbtk,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 6,
+        "dmin": 0.2,
+        "rms": 0.4,
+        "gap": 109,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.3 - 63 km ESE of Knik River, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -147.812,
+          61.24,
+          25.4
+        ]
+      },
+      "id": "aka2026zlrbtk"
     }
   ],
   "bbox": [
-    -152.176,
-    -56.6385,
-    1.6200000047684,
-    -121.23816680908,
-    62.449,
-    100.7
+    -147.812,
+    17.942833333333,
+    2.920000076294,
+    -66.839166666667,
+    61.24,
+    25.4
   ]
 }
