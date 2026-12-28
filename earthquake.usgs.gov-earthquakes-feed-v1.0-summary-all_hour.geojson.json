@@ -1,264 +1,184 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798353120000,
+    "generated": 1798440261000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 9
+    "count": 5
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.04,
-        "place": "11 km S of Idyllwild, CA",
-        "time": 1798352787410,
-        "updated": 1798353000079,
+        "mag": 1.07,
+        "place": "40 km ESE of Johannesburg, CA",
+        "time": 1798439915780,
+        "updated": 1798440117089,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380975",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41380975.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381407",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41381407.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 17,
+        "sig": 18,
         "net": "ci",
-        "code": "41380975",
-        "ids": ",ci41380975,",
+        "code": "41381407",
+        "ids": ",ci41381407,",
         "sources": ",ci,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 55,
-        "dmin": 0.08046,
-        "rms": 0.19,
-        "gap": 36,
+        "nst": 26,
+        "dmin": 0.2177,
+        "rms": 0.14,
+        "gap": 33,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.0 - 11 km S of Idyllwild, CA"
+        "title": "M 1.1 - 40 km ESE of Johannesburg, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.72317,
-          33.64517,
-          16.22
+          -117.236,
+          35.22333,
+          1.06
         ]
       },
-      "id": "ci41380975"
+      "id": "ci41381407"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.1,
-        "place": "43 km E of Yakutat, Alaska",
-        "time": 1798352290780,
-        "updated": 1798352412851,
+        "mag": 1.99,
+        "place": "21 km NNE of Yerington, Nevada",
+        "time": 1798439746337,
+        "updated": 1798439877657,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zpkmoe",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zpkmoe.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928652",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nn00928652.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 68,
+        "sig": 61,
+        "net": "nn",
+        "code": "00928652",
+        "ids": ",nn00928652,",
+        "sources": ",nn,",
+        "types": ",origin,phase-data,",
+        "nst": 23,
+        "dmin": 0.097,
+        "rms": 0.1666,
+        "gap": 57,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.0 - 21 km NNE of Yerington, Nevada"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.049,
+          39.1545,
+          9.4407
+        ]
+      },
+      "id": "nn00928652"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.8,
+        "place": "51 km W of Tyonek, Alaska",
+        "time": 1798438586085,
+        "updated": 1798438632026,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zrgloi",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zrgloi.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 10,
         "net": "ak",
-        "code": "a2026zpkmoe",
-        "ids": ",aka2026zpkmoe,",
+        "code": "a2026zrgloi",
+        "ids": ",aka2026zrgloi,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 18,
-        "dmin": 0.3,
-        "rms": 0.7,
-        "gap": 179,
+        "nst": 7,
+        "dmin": 0.1,
+        "rms": 0.6,
+        "gap": 306,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.1 - 43 km E of Yakutat, Alaska"
+        "title": "M 0.8 - 51 km W of Tyonek, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -138.956,
-          59.541,
-          8.9
+          -152.099,
+          61.075,
+          5
         ]
       },
-      "id": "aka2026zpkmoe"
+      "id": "aka2026zrgloi"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 0.93,
-        "place": "4 km ENE of Lake Arrowhead, CA",
-        "time": 1798352240860,
-        "updated": 1798352442724,
+        "mag": 1.9,
+        "place": "27 km S of Susitna, Alaska",
+        "time": 1798437690251,
+        "updated": 1798437761932,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380967",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41380967.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zrfypp",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zrfypp.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 13,
-        "net": "ci",
-        "code": "41380967",
-        "ids": ",ci41380967,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 45,
-        "dmin": 0.06383,
-        "rms": 0.15,
-        "gap": 37,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 0.9 - 4 km ENE of Lake Arrowhead, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.14933,
-          34.25767,
-          7
-        ]
-      },
-      "id": "ci41380967"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.39,
-        "place": "14 km S of Volcano, Hawaii",
-        "time": 1798352124590,
-        "updated": 1798352332410,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75089927",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75089927.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 88,
-        "net": "hv",
-        "code": "75089927",
-        "ids": ",hv75089927,",
-        "sources": ",hv,",
-        "types": ",origin,phase-data,",
-        "nst": 48,
-        "dmin": 0.03204,
-        "rms": 0.219999999,
-        "gap": 89,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.4 - 14 km S of Volcano, Hawaii"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -155.215835571289,
-          19.3123340606689,
-          0.589999973773956
-        ]
-      },
-      "id": "hv75089927"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2,
-        "place": "72 km WNW of Petersville, Alaska",
-        "time": 1798351511768,
-        "updated": 1798351742959,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zpkbgz",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zpkbgz.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 62,
+        "sig": 56,
         "net": "ak",
-        "code": "a2026zpkbgz",
-        "ids": ",aka2026zpkbgz,",
+        "code": "a2026zrfypp",
+        "ids": ",aka2026zrfypp,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 19,
+        "nst": 27,
         "dmin": 0.2,
-        "rms": 0.7,
-        "gap": 117,
+        "rms": 0.6,
+        "gap": 63,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.0 - 72 km WNW of Petersville, Alaska"
+        "title": "M 1.9 - 27 km S of Susitna, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -152.135,
-          62.669,
-          3.2
+          -150.589,
+          61.301,
+          53
         ]
       },
-      "id": "aka2026zpkbgz"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.5,
-        "place": "76 km NW of Ninilchik, Alaska",
-        "time": 1798350913469,
-        "updated": 1798351578572,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zpjspj",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zpjspj.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 4,
-        "net": "ak",
-        "code": "a2026zpjspj",
-        "ids": ",aka2026zpjspj,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 6,
-        "dmin": 0,
-        "rms": 0.1,
-        "gap": 99,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 0.5 - 76 km NW of Ninilchik, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -152.757,
-          60.476,
-          5.5
-        ]
-      },
-      "id": "aka2026zpjspj"
+      "id": "aka2026zrfypp"
     },
     {
       "type": "Feature",
       "properties": {
         "mag": 0.65,
-        "place": "7 km WNW of Cobb, CA",
-        "time": 1798350372940,
-        "updated": 1798350470795,
+        "place": "6 km N of Lake Henshaw, CA",
+        "time": 1798436974190,
+        "updated": 1798437175346,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484581",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75484581.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381399",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41381399.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
@@ -266,116 +186,36 @@
         "status": "automatic",
         "tsunami": 0,
         "sig": 6,
-        "net": "nc",
-        "code": "75484581",
-        "ids": ",nc75484581,",
-        "sources": ",nc,",
+        "net": "ci",
+        "code": "41381399",
+        "ids": ",ci41381399,",
+        "sources": ",ci,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 9,
-        "dmin": 0.01325,
-        "rms": 0.02,
-        "gap": 85,
-        "magType": "md",
+        "nst": 38,
+        "dmin": 0.06305,
+        "rms": 0.16,
+        "gap": 35,
+        "magType": "ml",
         "type": "earthquake",
-        "title": "M 0.7 - 7 km WNW of Cobb, CA"
+        "title": "M 0.7 - 6 km N of Lake Henshaw, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.807167053223,
-          38.8366661071777,
-          1.87999999523163
+          -116.76117,
+          33.29917,
+          11.36
         ]
       },
-      "id": "nc75484581"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2,
-        "place": "4 km SE of San Ramon, CA",
-        "time": 1798350364440,
-        "updated": 1798350461041,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484576",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75484576.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 62,
-        "net": "nc",
-        "code": "75484576",
-        "ids": ",nc75484576,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 13,
-        "dmin": 0.03019,
-        "rms": 0.19,
-        "gap": 126,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 2.0 - 4 km SE of San Ramon, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -121.936996459961,
-          37.7566680908203,
-          6.48000001907349
-        ]
-      },
-      "id": "nc75484576"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 3.03,
-        "place": "79 km S of La Parguera, Puerto Rico",
-        "time": 1798349857550,
-        "updated": 1798351531220,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542283",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/pr71542283.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 141,
-        "net": "pr",
-        "code": "71542283",
-        "ids": ",pr71542283,",
-        "sources": ",pr,",
-        "types": ",origin,phase-data,",
-        "nst": 16,
-        "dmin": 0.7126,
-        "rms": 0.39,
-        "gap": 252,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 3.0 - 79 km S of La Parguera, Puerto Rico"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -67.0538333333333,
-          17.253,
-          30.4
-        ]
-      },
-      "id": "pr71542283"
+      "id": "ci41381399"
     }
   ],
   "bbox": [
-    -155.21583557129,
-    17.253,
-    0.58999997377396,
-    -67.053833333333,
-    62.669,
-    30.4
+    -152.099,
+    33.29917,
+    1.06,
+    -116.76117,
+    61.301,
+    53
   ]
 }
