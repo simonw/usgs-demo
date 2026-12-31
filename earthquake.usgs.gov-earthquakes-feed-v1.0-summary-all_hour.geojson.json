@@ -1,344 +1,144 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798612461000,
+    "generated": 1798698960000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 10
+    "count": 5
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.5,
-        "place": "136 km NW of Yakutat, Alaska",
-        "time": 1798612386430,
-        "updated": 1798612454908,
+        "mag": 3.8,
+        "place": "38 km NNW of Valdez, Alaska",
+        "time": 1798698779116,
+        "updated": 1798698933508,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zuzbdt",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zuzbdt.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwvbpq",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zwvbpq.geojson",
         "felt": null,
         "cdi": null,
-        "mmi": null,
+        "mmi": 3.098,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 35,
+        "sig": 222,
         "net": "ak",
-        "code": "a2026zuzbdt",
-        "ids": ",aka2026zuzbdt,",
+        "code": "a2026zwvbpq",
+        "ids": ",aka2026zwvbpq,",
         "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 18,
-        "dmin": 0.2,
-        "rms": 0.9,
-        "gap": 80,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.5 - 136 km NW of Yakutat, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -141.284,
-          60.494,
-          13
-        ]
-      },
-      "id": "aka2026zuzbdt"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.26,
-        "place": "8 km WNW of Cobb, CA",
-        "time": 1798611845420,
-        "updated": 1798611941843,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75485716",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75485716.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 24,
-        "net": "nc",
-        "code": "75485716",
-        "ids": ",nc75485716,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 17,
-        "dmin": 0.008867,
-        "rms": 0.03,
-        "gap": 60,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 1.3 - 8 km WNW of Cobb, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.815170288086,
-          38.8484992980957,
-          1.22000002861023
-        ]
-      },
-      "id": "nc75485716"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.1,
-        "place": "4 km NNW of Ridgeway, Alaska",
-        "time": 1798611786582,
-        "updated": 1798611862031,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zuysmv",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zuysmv.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 68,
-        "net": "ak",
-        "code": "a2026zuysmv",
-        "ids": ",aka2026zuysmv,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 23,
-        "dmin": 0.4,
-        "rms": 0.6,
-        "gap": 99,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.1 - 4 km NNW of Ridgeway, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -151.105,
-          60.572,
-          70.2
-        ]
-      },
-      "id": "aka2026zuysmv"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.9,
-        "place": "64 km E of Cantwell, Alaska",
-        "time": 1798611717740,
-        "updated": 1798611828145,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zuyrmc",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zuyrmc.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 56,
-        "net": "ak",
-        "code": "a2026zuyrmc",
-        "ids": ",aka2026zuyrmc,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 28,
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 111,
         "dmin": 0.3,
         "rms": 0.8,
-        "gap": 46,
+        "gap": 23,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.9 - 64 km E of Cantwell, Alaska"
+        "title": "M 3.8 - 38 km NNW of Valdez, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -147.656,
-          63.365,
-          71.5
+          -146.565,
+          61.459,
+          28.7
         ]
       },
-      "id": "aka2026zuyrmc"
+      "id": "aka2026zwvbpq"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.1,
-        "place": "6 km WNW of Cobb, CA",
-        "time": 1798611436520,
-        "updated": 1798611532769,
+        "mag": 2.4,
+        "place": "24 km W of Susitna, Alaska",
+        "time": 1798697933385,
+        "updated": 1798698022314,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75485711",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75485711.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwupjv",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zwupjv.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 19,
-        "net": "nc",
-        "code": "75485711",
-        "ids": ",nc75485711,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 20,
-        "dmin": 0.00436,
-        "rms": 0.03,
-        "gap": 47,
-        "magType": "md",
+        "sig": 89,
+        "net": "ak",
+        "code": "a2026zwupjv",
+        "ids": ",aka2026zwupjv,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 14,
+        "dmin": 0.2,
+        "rms": 0.7,
+        "gap": 78,
+        "magType": "ml",
         "type": "earthquake",
-        "title": "M 1.1 - 6 km WNW of Cobb, CA"
+        "title": "M 2.4 - 24 km W of Susitna, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.793830871582,
-          38.8349990844727,
-          1.67999994754791
+          -150.974,
+          61.575,
+          72.2
         ]
       },
-      "id": "nc75485711"
+      "id": "aka2026zwupjv"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.13,
-        "place": "6 km NNW of Pinnacles, CA",
-        "time": 1798610177790,
-        "updated": 1798611735903,
+        "mag": 0.63,
+        "place": "3 km NE of The Geysers, CA",
+        "time": 1798697909400,
+        "updated": 1798698006965,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75485706",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75485706.geojson",
-        "felt": 1,
-        "cdi": 0,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 70,
-        "net": "nc",
-        "code": "75485706",
-        "ids": ",nc75485706,",
-        "sources": ",nc,",
-        "types": ",dyfi,nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 13,
-        "dmin": 0.01274,
-        "rms": 0.05,
-        "gap": 139,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 2.1 - 6 km NNW of Pinnacles, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -121.177665710449,
-          36.5828323364258,
-          4.98999977111816
-        ]
-      },
-      "id": "nc75485706"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.72,
-        "place": "22 km ENE of San Ardo, CA",
-        "time": 1798610128150,
-        "updated": 1798610227686,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75485701",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75485701.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486096",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75486096.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 46,
+        "sig": 6,
         "net": "nc",
-        "code": "75485701",
-        "ids": ",nc75485701,",
+        "code": "75486096",
+        "ids": ",nc75486096,",
         "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 10,
-        "dmin": 0.07474,
-        "rms": 0.04,
-        "gap": 152,
+        "nst": 8,
+        "dmin": 0.01949,
+        "rms": 0.06,
+        "gap": 102,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 1.7 - 22 km ENE of San Ardo, CA"
+        "title": "M 0.6 - 3 km NE of The Geysers, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -120.681831359863,
-          36.0966682434082,
-          2.07999992370605
+          -122.735168457031,
+          38.7971649169922,
+          0.970000028610229
         ]
       },
-      "id": "nc75485701"
+      "id": "nc75486096"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 1.87,
-        "place": "6 km NNW of Pinnacles, CA",
-        "time": 1798609743050,
-        "updated": 1798609841713,
+        "mag": 0.7,
+        "place": "4 km SW of Anza, CA",
+        "time": 1798697345150,
+        "updated": 1798697549687,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75485691",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75485691.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 54,
-        "net": "nc",
-        "code": "75485691",
-        "ids": ",nc75485691,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 6,
-        "dmin": 0.008166,
-        "rms": 0.02,
-        "gap": 194,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 1.9 - 6 km NNW of Pinnacles, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -121.175666809082,
-          36.5740013122559,
-          4.8899998664856
-        ]
-      },
-      "id": "nc75485691"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.74,
-        "place": "7 km E of Cabazon, CA",
-        "time": 1798609464730,
-        "updated": 1798609675294,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382127",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41382127.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382391",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41382391.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
@@ -347,75 +147,75 @@
         "tsunami": 0,
         "sig": 8,
         "net": "ci",
-        "code": "41382127",
-        "ids": ",ci41382127,",
+        "code": "41382391",
+        "ids": ",ci41382391,",
         "sources": ",ci,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 27,
-        "dmin": 0.1046,
-        "rms": 0.1,
-        "gap": 55,
+        "nst": 30,
+        "dmin": 0.07389,
+        "rms": 0.12,
+        "gap": 36,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 0.7 - 7 km E of Cabazon, CA"
+        "title": "M 0.7 - 4 km SW of Anza, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.71417,
-          33.91217,
-          12.27
+          -116.71017,
+          33.53433,
+          5.88
         ]
       },
-      "id": "ci41382127"
+      "id": "ci41382391"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.2,
-        "place": "5 km SSE of Big Lake, Alaska",
-        "time": 1798609039772,
-        "updated": 1798609152756,
+        "mag": 2.4,
+        "place": "35 km NNW of Paxson, Alaska",
+        "time": 1798695753851,
+        "updated": 1798695862489,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zuxetj",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zuxetj.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwtjxe",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zwtjxe.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 74,
+        "sig": 89,
         "net": "ak",
-        "code": "a2026zuxetj",
-        "ids": ",aka2026zuxetj,",
+        "code": "a2026zwtjxe",
+        "ids": ",aka2026zwtjxe,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 29,
-        "dmin": 0.4,
-        "rms": 0.5,
-        "gap": 57,
+        "nst": 33,
+        "dmin": 0,
+        "rms": 0.6,
+        "gap": 41,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.2 - 5 km SSE of Big Lake, Alaska"
+        "title": "M 2.4 - 35 km NNW of Paxson, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -149.9,
-          61.479,
-          62.3
+          -145.842,
+          63.395,
+          5
         ]
       },
-      "id": "aka2026zuxetj"
+      "id": "aka2026zwtjxe"
     }
   ],
   "bbox": [
-    -151.105,
-    33.91217,
-    1.2200000286102,
-    -116.71417,
-    63.365,
-    71.5
+    -150.974,
+    33.53433,
+    0.97000002861023,
+    -116.71017,
+    63.395,
+    72.2
   ]
 }
