@@ -1,221 +1,181 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798698960000,
+    "generated": 1798785321000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 5
+    "count": 4
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 3.8,
-        "place": "38 km NNW of Valdez, Alaska",
-        "time": 1798698779116,
-        "updated": 1798698933508,
+        "mag": 2.1,
+        "place": "38 km N of Petersville, Alaska",
+        "time": 1798784486676,
+        "updated": 1798784582109,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwvbpq",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zwvbpq.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": 3.098,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 222,
-        "net": "ak",
-        "code": "a2026zwvbpq",
-        "ids": ",aka2026zwvbpq,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,shakemap,",
-        "nst": 111,
-        "dmin": 0.3,
-        "rms": 0.8,
-        "gap": 23,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 3.8 - 38 km NNW of Valdez, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -146.565,
-          61.459,
-          28.7
-        ]
-      },
-      "id": "aka2026zwvbpq"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.4,
-        "place": "24 km W of Susitna, Alaska",
-        "time": 1798697933385,
-        "updated": 1798698022314,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwupjv",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zwupjv.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aamqag",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2027aamqag.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 89,
+        "sig": 68,
         "net": "ak",
-        "code": "a2026zwupjv",
-        "ids": ",aka2026zwupjv,",
+        "code": "a2027aamqag",
+        "ids": ",aka2027aamqag,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 14,
-        "dmin": 0.2,
-        "rms": 0.7,
-        "gap": 78,
+        "nst": 32,
+        "dmin": 0.3,
+        "rms": 0.6,
+        "gap": 66,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.4 - 24 km W of Susitna, Alaska"
+        "title": "M 2.1 - 38 km N of Petersville, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -150.974,
-          61.575,
-          72.2
+          -150.906,
+          62.84,
+          93.1
         ]
       },
-      "id": "aka2026zwupjv"
+      "id": "aka2027aamqag"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 0.63,
-        "place": "3 km NE of The Geysers, CA",
-        "time": 1798697909400,
-        "updated": 1798698006965,
+        "mag": 0.83,
+        "place": "4 km NNW of The Geysers, CA",
+        "time": 1798783297630,
+        "updated": 1798783394990,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486096",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75486096.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486456",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75486456.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 6,
+        "sig": 11,
         "net": "nc",
-        "code": "75486096",
-        "ids": ",nc75486096,",
+        "code": "75486456",
+        "ids": ",nc75486456,",
         "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 8,
-        "dmin": 0.01949,
-        "rms": 0.06,
-        "gap": 102,
+        "nst": 9,
+        "dmin": 0.01059,
+        "rms": 0.01,
+        "gap": 63,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 0.6 - 3 km NE of The Geysers, CA"
+        "title": "M 0.8 - 4 km NNW of The Geysers, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.735168457031,
-          38.7971649169922,
-          0.970000028610229
+          -122.781829833984,
+          38.8091659545898,
+          3.42000007629395
         ]
       },
-      "id": "nc75486096"
+      "id": "nc75486456"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 0.7,
-        "place": "4 km SW of Anza, CA",
-        "time": 1798697345150,
-        "updated": 1798697549687,
+        "mag": 2.46,
+        "place": "9 km N of Villalba, Puerto Rico",
+        "time": 1798782774410,
+        "updated": 1798784804480,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382391",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41382391.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542713",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/pr71542713.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
-        "status": "automatic",
+        "status": "reviewed",
         "tsunami": 0,
-        "sig": 8,
-        "net": "ci",
-        "code": "41382391",
-        "ids": ",ci41382391,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 30,
-        "dmin": 0.07389,
-        "rms": 0.12,
-        "gap": 36,
-        "magType": "ml",
+        "sig": 93,
+        "net": "pr",
+        "code": "71542713",
+        "ids": ",pr71542713,",
+        "sources": ",pr,",
+        "types": ",origin,phase-data,",
+        "nst": 11,
+        "dmin": 0.156,
+        "rms": 0.36,
+        "gap": 109,
+        "magType": "md",
         "type": "earthquake",
-        "title": "M 0.7 - 4 km SW of Anza, CA"
+        "title": "M 2.5 - 9 km N of Villalba, Puerto Rico"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.71017,
-          33.53433,
-          5.88
+          -66.4836666666667,
+          18.2125,
+          26.6
         ]
       },
-      "id": "ci41382391"
+      "id": "pr71542713"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.4,
-        "place": "35 km NNW of Paxson, Alaska",
-        "time": 1798695753851,
-        "updated": 1798695862489,
+        "mag": 2.8,
+        "place": "57 km W of Karluk, Alaska",
+        "time": 1798782186630,
+        "updated": 1798782318096,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwtjxe",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zwtjxe.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aallmp",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2027aallmp.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 89,
+        "sig": 121,
         "net": "ak",
-        "code": "a2026zwtjxe",
-        "ids": ",aka2026zwtjxe,",
+        "code": "a2027aallmp",
+        "ids": ",aka2027aallmp,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 33,
-        "dmin": 0,
+        "nst": 76,
+        "dmin": 0.5,
         "rms": 0.6,
-        "gap": 41,
+        "gap": 89,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.4 - 35 km NNW of Paxson, Alaska"
+        "title": "M 2.8 - 57 km W of Karluk, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -145.842,
-          63.395,
-          5
+          -155.413,
+          57.569,
+          65.6
         ]
       },
-      "id": "aka2026zwtjxe"
+      "id": "aka2027aallmp"
     }
   ],
   "bbox": [
-    -150.974,
-    33.53433,
-    0.97000002861023,
-    -116.71017,
-    63.395,
-    72.2
+    -155.413,
+    18.2125,
+    3.420000076294,
+    -66.483666666667,
+    62.84,
+    93.1
   ]
 }
