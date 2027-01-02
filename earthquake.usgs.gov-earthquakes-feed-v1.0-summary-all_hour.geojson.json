@@ -1,181 +1,301 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798785321000,
+    "generated": 1798871531000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
     "title": "USGS All Earthquakes, Past Hour",
     "status": 200,
     "api": "2.8.2",
-    "count": 4
+    "count": 7
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.1,
-        "place": "38 km N of Petersville, Alaska",
-        "time": 1798784486676,
-        "updated": 1798784582109,
+        "mag": 1.27,
+        "place": "15 km W of Toms Place, CA",
+        "time": 1798870520280,
+        "updated": 1798870615322,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aamqag",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2027aamqag.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486966",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75486966.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 68,
-        "net": "ak",
-        "code": "a2027aamqag",
-        "ids": ",aka2027aamqag,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 32,
-        "dmin": 0.3,
-        "rms": 0.6,
-        "gap": 66,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.1 - 38 km N of Petersville, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -150.906,
-          62.84,
-          93.1
-        ]
-      },
-      "id": "aka2027aamqag"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.83,
-        "place": "4 km NNW of The Geysers, CA",
-        "time": 1798783297630,
-        "updated": 1798783394990,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486456",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75486456.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 11,
+        "sig": 25,
         "net": "nc",
-        "code": "75486456",
-        "ids": ",nc75486456,",
+        "code": "75486966",
+        "ids": ",nc75486966,",
         "sources": ",nc,",
         "types": ",nearby-cities,origin,phase-data,",
-        "nst": 9,
-        "dmin": 0.01059,
-        "rms": 0.01,
-        "gap": 63,
+        "nst": 8,
+        "dmin": 0.08187,
+        "rms": 0.05,
+        "gap": 119,
         "magType": "md",
         "type": "earthquake",
-        "title": "M 0.8 - 4 km NNW of The Geysers, CA"
+        "title": "M 1.3 - 15 km W of Toms Place, CA"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.781829833984,
-          38.8091659545898,
-          3.42000007629395
+          -118.845497131348,
+          37.5381660461426,
+          6.61999988555908
         ]
       },
-      "id": "nc75486456"
+      "id": "nc75486966"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.46,
-        "place": "9 km N of Villalba, Puerto Rico",
-        "time": 1798782774410,
-        "updated": 1798784804480,
+        "mag": 1.55,
+        "place": "8 km WSW of Manhattan Beach, CA",
+        "time": 1798870048960,
+        "updated": 1798870257175,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542713",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/pr71542713.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382919",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41382919.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 37,
+        "net": "ci",
+        "code": "41382919",
+        "ids": ",ci41382919,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 47,
+        "dmin": 0.1047,
+        "rms": 0.2,
+        "gap": 128,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.6 - 8 km WSW of Manhattan Beach, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.49533,
+          33.856,
+          12.87
+        ]
+      },
+      "id": "ci41382919"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.8,
+        "place": "90 km NNW of Karluk, Alaska",
+        "time": 1798869763167,
+        "updated": 1798869803296,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027acidbu",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2027acidbu.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 10,
+        "net": "ak",
+        "code": "a2027acidbu",
+        "ids": ",aka2027acidbu,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 9,
+        "dmin": 0,
+        "rms": 1.3,
+        "gap": 108,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 0.8 - 90 km NNW of Karluk, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.195,
+          58.283,
+          5
+        ]
+      },
+      "id": "aka2027acidbu"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.94,
+        "place": "6 km WNW of The Geysers, CA",
+        "time": 1798869195850,
+        "updated": 1798869290359,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486951",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75486951.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 14,
+        "net": "nc",
+        "code": "75486951",
+        "ids": ",nc75486951,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 10,
+        "dmin": 0.01209,
+        "rms": 0.01,
+        "gap": 69,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.9 - 6 km WNW of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.809997558594,
+          38.8041648864746,
+          1.51999998092651
+        ]
+      },
+      "id": "nc75486951"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.9,
+        "place": "86 km SE of King Salmon, Alaska",
+        "time": 1798869096814,
+        "updated": 1798869262226,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027achtlj",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2027achtlj.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 12,
+        "net": "ak",
+        "code": "a2027achtlj",
+        "ids": ",aka2027achtlj,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 9,
+        "dmin": 0,
+        "rms": 0.2,
+        "gap": 156,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 0.9 - 86 km SE of King Salmon, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.45,
+          58.241,
+          5
+        ]
+      },
+      "id": "aka2027achtlj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 3.3,
+        "place": "196 km SE of Chiniak, Alaska",
+        "time": 1798868872549,
+        "updated": 1798871044874,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027achpxt",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2027achpxt.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 93,
-        "net": "pr",
-        "code": "71542713",
-        "ids": ",pr71542713,",
-        "sources": ",pr,",
+        "sig": 168,
+        "net": "ak",
+        "code": "a2027achpxt",
+        "ids": ",aka2027achpxt,",
+        "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 11,
-        "dmin": 0.156,
-        "rms": 0.36,
-        "gap": 109,
-        "magType": "md",
+        "nst": 34,
+        "dmin": 1.9,
+        "rms": 0.9,
+        "gap": 270,
+        "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.5 - 9 km N of Villalba, Puerto Rico"
+        "title": "M 3.3 - 196 km SE of Chiniak, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -66.4836666666667,
-          18.2125,
-          26.6
+          -150.258,
+          56.238,
+          5
         ]
       },
-      "id": "pr71542713"
+      "id": "aka2027achpxt"
     },
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.8,
-        "place": "57 km W of Karluk, Alaska",
-        "time": 1798782186630,
-        "updated": 1798782318096,
+        "mag": 2.2,
+        "place": "91 km NNW of Aleneva, Alaska",
+        "time": 1798868421592,
+        "updated": 1798870818267,
         "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aallmp",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2027aallmp.geojson",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027achjrr",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2027achjrr.geojson",
         "felt": null,
         "cdi": null,
         "mmi": null,
         "alert": null,
-        "status": "automatic",
+        "status": "reviewed",
         "tsunami": 0,
-        "sig": 121,
+        "sig": 74,
         "net": "ak",
-        "code": "a2027aallmp",
-        "ids": ",aka2027aallmp,",
+        "code": "a2027achjrr",
+        "ids": ",aka2027achjrr,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 76,
-        "dmin": 0.5,
+        "nst": 42,
+        "dmin": 0.1,
         "rms": 0.6,
-        "gap": 89,
+        "gap": 76,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.8 - 57 km W of Karluk, Alaska"
+        "title": "M 2.2 - 91 km NNW of Aleneva, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -155.413,
-          57.569,
-          65.6
+          -153.606,
+          58.796,
+          6.3
         ]
       },
-      "id": "aka2027aallmp"
+      "id": "aka2027achjrr"
     }
   ],
   "bbox": [
-    -155.413,
-    18.2125,
-    3.420000076294,
-    -66.483666666667,
-    62.84,
-    93.1
+    -155.45,
+    33.856,
+    1.5199999809265,
+    -118.49533,
+    58.796,
+    12.87
   ]
 }
